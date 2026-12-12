@@ -1,13 +1,13 @@
 {
  "version": 1,
- "generatedAt": "2026-12-11T12:04:14.678Z",
+ "generatedAt": "2026-12-12T05:55:15.789Z",
  "intervalMinutes": 60,
  "fighters": {
   "shinryu": {
    "youtube": {
-    "status": "ok",
+    "status": "unavailable",
     "source": "youtube-rss",
-    "fetchedAt": "2026-12-11T12:04:14.678Z",
+    "fetchedAt": "2026-12-12T05:55:15.789Z",
     "lastSuccessAt": "2026-12-11T12:04:14.678Z",
     "channel": {
      "id": "UCmfh-87a6MXbwpht28pyroA",
@@ -47,14 +47,15 @@
        "height": 360
       }
      }
-    ]
+    ],
+    "error": "HTTP 503: <!DOCTYPE html>\n<html lang=en>\n  <meta charset=utf-8>\n  <meta name=viewport content=\"initial-scale=1, minimum-scale=1, width=device-width\">\n  <title>Error 503 (Server Error)!!1</title>\n  <style>\n    *"
    }
   },
   "ougikubo": {
    "youtube": {
-    "status": "ok",
+    "status": "unavailable",
     "source": "youtube-rss",
-    "fetchedAt": "2026-12-11T12:04:14.678Z",
+    "fetchedAt": "2026-12-12T05:55:15.789Z",
     "lastSuccessAt": "2026-12-11T12:04:14.678Z",
     "channel": {
      "id": "UC7vKmzcPgsVUJXtHWsGVq-A",
@@ -94,15 +95,16 @@
        "height": 360
       }
      }
-    ]
+    ],
+    "error": "HTTP 503: <!DOCTYPE html>\n<html lang=en>\n  <meta charset=utf-8>\n  <meta name=viewport content=\"initial-scale=1, minimum-scale=1, width=device-width\">\n  <title>Error 503 (Server Error)!!1</title>\n  <style>\n    *"
    }
   },
   "inoue": {
    "youtube": {
     "status": "ok",
     "source": "youtube-rss",
-    "fetchedAt": "2026-12-11T12:04:14.678Z",
-    "lastSuccessAt": "2026-12-11T12:04:14.678Z",
+    "fetchedAt": "2026-12-12T05:55:15.789Z",
+    "lastSuccessAt": "2026-12-12T05:55:15.789Z",
     "channel": {
      "id": "UCuLHbp1vovgv2JUdXdot_DA",
      "title": "【井上直樹】なおきっきちゃんねる"
@@ -146,9 +148,9 @@
   },
   "motoya": {
    "youtube": {
-    "status": "ok",
+    "status": "unavailable",
     "source": "youtube-rss",
-    "fetchedAt": "2026-12-11T12:04:14.678Z",
+    "fetchedAt": "2026-12-12T05:55:15.789Z",
     "lastSuccessAt": "2026-12-11T12:04:14.678Z",
     "channel": {
      "id": "UCglmYU7sr0Vo-R7Wty1bkZQ",
@@ -188,14 +190,15 @@
        "height": 360
       }
      }
-    ]
+    ],
+    "error": "HTTP 503: <!DOCTYPE html>\n<html lang=en>\n  <meta charset=utf-8>\n  <meta name=viewport content=\"initial-scale=1, minimum-scale=1, width=device-width\">\n  <title>Error 503 (Server Error)!!1</title>\n  <style>\n    *"
    }
   },
   "goto": {
    "youtube": {
-    "status": "ok",
+    "status": "unavailable",
     "source": "youtube-rss",
-    "fetchedAt": "2026-12-11T12:04:14.678Z",
+    "fetchedAt": "2026-12-12T05:55:15.789Z",
     "lastSuccessAt": "2026-12-11T12:04:14.678Z",
     "channel": {
      "id": "UC-n2WuHwVqEi338R-huj9cA",
@@ -235,14 +238,15 @@
        "height": 360
       }
      }
-    ]
+    ],
+    "error": "HTTP 503: <!DOCTYPE html>\n<html lang=en>\n  <meta charset=utf-8>\n  <meta name=viewport content=\"initial-scale=1, minimum-scale=1, width=device-width\">\n  <title>Error 503 (Server Error)!!1</title>\n  <style>\n    *"
    }
   },
   "asakura": {
    "youtube": {
-    "status": "ok",
+    "status": "unavailable",
     "source": "youtube-rss",
-    "fetchedAt": "2026-12-11T12:04:14.678Z",
+    "fetchedAt": "2026-12-12T05:55:15.789Z",
     "lastSuccessAt": "2026-12-11T12:04:14.678Z",
     "channel": {
      "id": "UCJZVj2iBrdvbNc416i0V-UA",
@@ -282,14 +286,15 @@
        "height": 360
       }
      }
-    ]
+    ],
+    "error": "HTTP 503: <!DOCTYPE html>\n<html lang=en>\n  <meta charset=utf-8>\n  <meta name=viewport content=\"initial-scale=1, minimum-scale=1, width=device-width\">\n  <title>Error 503 (Server Error)!!1</title>\n  <style>\n    *"
    }
   },
   "koike": {
    "youtube": {
-    "status": "ok",
+    "status": "unavailable",
     "source": "youtube-rss",
-    "fetchedAt": "2026-12-11T12:04:14.678Z",
+    "fetchedAt": "2026-12-12T05:55:15.789Z",
     "lastSuccessAt": "2026-12-11T12:04:14.678Z",
     "channel": {
      "id": "UC2yf1R3Z48xe7faHhvhaVQA",
@@ -329,14 +334,15 @@
        "height": 360
       }
      }
-    ]
+    ],
+    "error": "HTTP 503: <!DOCTYPE html>\n<html lang=en>\n  <meta charset=utf-8>\n  <meta name=viewport content=\"initial-scale=1, minimum-scale=1, width=device-width\">\n  <title>Error 503 (Server Error)!!1</title>\n  <style>\n    *"
    }
   },
   "akimoto": {
    "youtube": {
-    "status": "ok",
+    "status": "unavailable",
     "source": "youtube-rss",
-    "fetchedAt": "2026-12-11T12:04:14.678Z",
+    "fetchedAt": "2026-12-12T05:55:15.789Z",
     "lastSuccessAt": "2026-12-11T12:04:14.678Z",
     "channel": {
      "id": "UCd7FROEsP6LNEV3XT7TUFzg",
@@ -376,15 +382,16 @@
        "height": 360
       }
      }
-    ]
+    ],
+    "error": "HTTP 503: <!DOCTYPE html>\n<html lang=en>\n  <meta charset=utf-8>\n  <meta name=viewport content=\"initial-scale=1, minimum-scale=1, width=device-width\">\n  <title>Error 503 (Server Error)!!1</title>\n  <style>\n    *"
    }
   },
   "suzuki": {
    "youtube": {
     "status": "ok",
     "source": "youtube-rss",
-    "fetchedAt": "2026-12-11T12:04:14.678Z",
-    "lastSuccessAt": "2026-12-11T12:04:14.678Z",
+    "fetchedAt": "2026-12-12T05:55:15.789Z",
+    "lastSuccessAt": "2026-12-12T05:55:15.789Z",
     "channel": {
      "id": "UCqGGEgRROwOFdagbsKsh5OA",
      "title": "鈴木 千裕 Chihiro Suzuki"
@@ -430,8 +437,8 @@
    "youtube": {
     "status": "ok",
     "source": "youtube-rss",
-    "fetchedAt": "2026-12-11T12:04:14.678Z",
-    "lastSuccessAt": "2026-12-11T12:04:14.678Z",
+    "fetchedAt": "2026-12-12T05:55:15.789Z",
+    "lastSuccessAt": "2026-12-12T05:55:15.789Z",
     "channel": {
      "id": "UCmddHtZJvNrFdKJ9GBO401w",
      "title": "平本蓮  BLACKROSE"
@@ -475,9 +482,9 @@
   },
   "satoshi": {
    "youtube": {
-    "status": "ok",
+    "status": "unavailable",
     "source": "youtube-rss",
-    "fetchedAt": "2026-12-11T12:04:14.678Z",
+    "fetchedAt": "2026-12-12T05:55:15.789Z",
     "lastSuccessAt": "2026-12-11T12:04:14.678Z",
     "channel": {
      "id": "UC_y74TtJIX_ugYDBlYXxlxg",
@@ -517,14 +524,15 @@
        "height": 360
       }
      }
-    ]
+    ],
+    "error": "HTTP 503: <!DOCTYPE html>\n<html lang=en>\n  <meta charset=utf-8>\n  <meta name=viewport content=\"initial-scale=1, minimum-scale=1, width=device-width\">\n  <title>Error 503 (Server Error)!!1</title>\n  <style>\n    *"
    }
   },
   "izawa": {
    "youtube": {
-    "status": "ok",
+    "status": "unavailable",
     "source": "youtube-rss",
-    "fetchedAt": "2026-12-11T12:04:14.678Z",
+    "fetchedAt": "2026-12-12T05:55:15.789Z",
     "lastSuccessAt": "2026-12-11T12:04:14.678Z",
     "channel": {
      "id": "UCDXe3wEy3AfZOyMbIwXW9rw",
@@ -564,14 +572,15 @@
        "height": 360
       }
      }
-    ]
+    ],
+    "error": "HTTP 503: <!DOCTYPE html>\n<html lang=en>\n  <meta charset=utf-8>\n  <meta name=viewport content=\"initial-scale=1, minimum-scale=1, width=device-width\">\n  <title>Error 503 (Server Error)!!1</title>\n  <style>\n    *"
    }
   },
   "n-donmai-kawabata": {
    "youtube": {
-    "status": "ok",
+    "status": "unavailable",
     "source": "youtube-rss",
-    "fetchedAt": "2026-12-11T12:04:14.678Z",
+    "fetchedAt": "2026-12-12T05:55:15.789Z",
     "lastSuccessAt": "2026-12-11T12:04:14.678Z",
     "channel": {
      "id": "UC2dMZ0-RekJkm4dQYnraW7g",
@@ -611,14 +620,15 @@
        "height": 360
       }
      }
-    ]
+    ],
+    "error": "HTTP 503: <!DOCTYPE html>\n<html lang=en>\n  <meta charset=utf-8>\n  <meta name=viewport content=\"initial-scale=1, minimum-scale=1, width=device-width\">\n  <title>Error 503 (Server Error)!!1</title>\n  <style>\n    *"
    }
   },
   "ayaka-hamasaki": {
    "youtube": {
-    "status": "ok",
+    "status": "unavailable",
     "source": "youtube-rss",
-    "fetchedAt": "2026-12-11T12:04:14.678Z",
+    "fetchedAt": "2026-12-12T05:55:15.789Z",
     "lastSuccessAt": "2026-12-11T12:04:14.678Z",
     "channel": {
      "id": "UCX4TiOv-KFfWglvlvLw0gtw",
@@ -658,14 +668,15 @@
        "height": 360
       }
      }
-    ]
+    ],
+    "error": "HTTP 503: <!DOCTYPE html>\n<html lang=en>\n  <meta charset=utf-8>\n  <meta name=viewport content=\"initial-scale=1, minimum-scale=1, width=device-width\">\n  <title>Error 503 (Server Error)!!1</title>\n  <style>\n    *"
    }
   },
   "daichi-tomizawa": {
    "youtube": {
-    "status": "ok",
+    "status": "unavailable",
     "source": "youtube-rss",
-    "fetchedAt": "2026-12-11T12:04:14.678Z",
+    "fetchedAt": "2026-12-12T05:55:15.789Z",
     "lastSuccessAt": "2026-12-11T12:04:14.678Z",
     "channel": {
      "id": "UCbvMeXGcSb-v2m18LHkBigg",
@@ -705,14 +716,15 @@
        "height": 360
       }
      }
-    ]
+    ],
+    "error": "HTTP 503: <!DOCTYPE html>\n<html lang=en>\n  <meta charset=utf-8>\n  <meta name=viewport content=\"initial-scale=1, minimum-scale=1, width=device-width\">\n  <title>Error 503 (Server Error)!!1</title>\n  <style>\n    *"
    }
   },
   "erson-yamamoto": {
    "youtube": {
-    "status": "ok",
+    "status": "unavailable",
     "source": "youtube-rss",
-    "fetchedAt": "2026-12-11T12:04:14.678Z",
+    "fetchedAt": "2026-12-12T05:55:15.789Z",
     "lastSuccessAt": "2026-12-11T12:04:14.678Z",
     "channel": {
      "id": "UC8X3NozweVH39FytLWvIBmA",
@@ -752,14 +764,15 @@
        "height": 360
       }
      }
-    ]
+    ],
+    "error": "HTTP 503: <!DOCTYPE html>\n<html lang=en>\n  <meta charset=utf-8>\n  <meta name=viewport content=\"initial-scale=1, minimum-scale=1, width=device-width\">\n  <title>Error 503 (Server Error)!!1</title>\n  <style>\n    *"
    }
   },
   "genji-umeno": {
    "youtube": {
-    "status": "ok",
+    "status": "unavailable",
     "source": "youtube-rss",
-    "fetchedAt": "2026-12-11T12:04:14.678Z",
+    "fetchedAt": "2026-12-12T05:55:15.789Z",
     "lastSuccessAt": "2026-12-11T12:04:14.678Z",
     "channel": {
      "id": "UCsFf0pNdtdFy7R76F0m3iOg",
@@ -799,14 +812,15 @@
        "height": 360
       }
      }
-    ]
+    ],
+    "error": "HTTP 503: <!DOCTYPE html>\n<html lang=en>\n  <meta charset=utf-8>\n  <meta name=viewport content=\"initial-scale=1, minimum-scale=1, width=device-width\">\n  <title>Error 503 (Server Error)!!1</title>\n  <style>\n    *"
    }
   },
   "hideki-sekine": {
    "youtube": {
-    "status": "ok",
+    "status": "unavailable",
     "source": "youtube-rss",
-    "fetchedAt": "2026-12-11T12:04:14.678Z",
+    "fetchedAt": "2026-12-12T05:55:15.789Z",
     "lastSuccessAt": "2026-12-11T12:04:14.678Z",
     "channel": {
      "id": "UCvG_RjzKKEwVzqPjDaWdkNA",
@@ -846,14 +860,15 @@
        "height": 360
       }
      }
-    ]
+    ],
+    "error": "HTTP 503: <!DOCTYPE html>\n<html lang=en>\n  <meta charset=utf-8>\n  <meta name=viewport content=\"initial-scale=1, minimum-scale=1, width=device-width\">\n  <title>Error 503 (Server Error)!!1</title>\n  <style>\n    *"
    }
   },
   "hiroaki-suzuki": {
    "youtube": {
-    "status": "ok",
+    "status": "unavailable",
     "source": "youtube-rss",
-    "fetchedAt": "2026-12-11T12:04:14.678Z",
+    "fetchedAt": "2026-12-12T05:55:15.789Z",
     "lastSuccessAt": "2026-12-11T12:04:14.678Z",
     "channel": {
      "id": "UCDEQcn0d5hTOuJz-kJ-jWWg",
@@ -893,14 +908,15 @@
        "height": 360
       }
      }
-    ]
+    ],
+    "error": "HTTP 503: <!DOCTYPE html>\n<html lang=en>\n  <meta charset=utf-8>\n  <meta name=viewport content=\"initial-scale=1, minimum-scale=1, width=device-width\">\n  <title>Error 503 (Server Error)!!1</title>\n  <style>\n    *"
    }
   },
   "hiroya-kondo": {
    "youtube": {
-    "status": "ok",
+    "status": "unavailable",
     "source": "youtube-rss",
-    "fetchedAt": "2026-12-11T12:04:14.678Z",
+    "fetchedAt": "2026-12-12T05:55:15.789Z",
     "lastSuccessAt": "2026-12-11T12:04:14.678Z",
     "channel": {
      "id": "UCfCeMNcY3OjomqBPcBQhR5g",
@@ -940,14 +956,15 @@
        "height": 360
       }
      }
-    ]
+    ],
+    "error": "HTTP 503: <!DOCTYPE html>\n<html lang=en>\n  <meta charset=utf-8>\n  <meta name=viewport content=\"initial-scale=1, minimum-scale=1, width=device-width\">\n  <title>Error 503 (Server Error)!!1</title>\n  <style>\n    *"
    }
   },
   "hiroyuki-takaya": {
    "youtube": {
-    "status": "ok",
+    "status": "unavailable",
     "source": "youtube-rss",
-    "fetchedAt": "2026-12-11T12:04:14.678Z",
+    "fetchedAt": "2026-12-12T05:55:15.789Z",
     "lastSuccessAt": "2026-12-11T12:04:14.678Z",
     "channel": {
      "id": "UCdseQUrKw20EliPDBEzV_LQ",
@@ -987,14 +1004,15 @@
        "height": 360
       }
      }
-    ]
+    ],
+    "error": "HTTP 503: <!DOCTYPE html>\n<html lang=en>\n  <meta charset=utf-8>\n  <meta name=viewport content=\"initial-scale=1, minimum-scale=1, width=device-width\">\n  <title>Error 503 (Server Error)!!1</title>\n  <style>\n    *"
    }
   },
   "hyuma-yasui": {
    "youtube": {
-    "status": "ok",
+    "status": "unavailable",
     "source": "youtube-rss",
-    "fetchedAt": "2026-12-11T12:04:14.678Z",
+    "fetchedAt": "2026-12-12T05:55:15.789Z",
     "lastSuccessAt": "2026-12-11T12:04:14.678Z",
     "channel": {
      "id": "UCnHuySSxNFZXPfjXFUJlTQw",
@@ -1034,14 +1052,15 @@
        "height": 360
       }
      }
-    ]
+    ],
+    "error": "HTTP 503: <!DOCTYPE html>\n<html lang=en>\n  <meta charset=utf-8>\n  <meta name=viewport content=\"initial-scale=1, minimum-scale=1, width=device-width\">\n  <title>Error 503 (Server Error)!!1</title>\n  <style>\n    *"
    }
   },
   "juntaro-ushiku": {
    "youtube": {
-    "status": "ok",
+    "status": "unavailable",
     "source": "youtube-rss",
-    "fetchedAt": "2026-12-11T12:04:14.678Z",
+    "fetchedAt": "2026-12-12T05:55:15.789Z",
     "lastSuccessAt": "2026-12-11T12:04:14.678Z",
     "channel": {
      "id": "UCcZM76gUfS5geagIHNES-eA",
@@ -1081,14 +1100,15 @@
        "height": 360
       }
      }
-    ]
+    ],
+    "error": "HTTP 503: <!DOCTYPE html>\n<html lang=en>\n  <meta charset=utf-8>\n  <meta name=viewport content=\"initial-scale=1, minimum-scale=1, width=device-width\">\n  <title>Error 503 (Server Error)!!1</title>\n  <style>\n    *"
    }
   },
   "kai-asakura": {
    "youtube": {
-    "status": "ok",
+    "status": "unavailable",
     "source": "youtube-rss",
-    "fetchedAt": "2026-12-11T12:04:14.678Z",
+    "fetchedAt": "2026-12-12T05:55:15.789Z",
     "lastSuccessAt": "2026-12-11T12:04:14.678Z",
     "channel": {
      "id": "UCbqtn4vldMg5HjKims7MWfw",
@@ -1128,14 +1148,15 @@
        "height": 360
       }
      }
-    ]
+    ],
+    "error": "HTTP 503: <!DOCTYPE html>\n<html lang=en>\n  <meta charset=utf-8>\n  <meta name=viewport content=\"initial-scale=1, minimum-scale=1, width=device-width\">\n  <title>Error 503 (Server Error)!!1</title>\n  <style>\n    *"
    }
   },
   "kanna-asakura": {
    "youtube": {
-    "status": "ok",
+    "status": "unavailable",
     "source": "youtube-rss",
-    "fetchedAt": "2026-12-11T12:04:14.678Z",
+    "fetchedAt": "2026-12-12T05:55:15.789Z",
     "lastSuccessAt": "2026-12-11T12:04:14.678Z",
     "channel": {
      "id": "UC1Fgn2YxBxviecK8QP7vsdg",
@@ -1175,14 +1196,15 @@
        "height": 360
       }
      }
-    ]
+    ],
+    "error": "HTTP 503: <!DOCTYPE html>\n<html lang=en>\n  <meta charset=utf-8>\n  <meta name=viewport content=\"initial-scale=1, minimum-scale=1, width=device-width\">\n  <title>Error 503 (Server Error)!!1</title>\n  <style>\n    *"
    }
   },
   "kazushi-sakuraba": {
    "youtube": {
-    "status": "ok",
+    "status": "unavailable",
     "source": "youtube-rss",
-    "fetchedAt": "2026-12-11T12:04:14.678Z",
+    "fetchedAt": "2026-12-12T05:55:15.789Z",
     "lastSuccessAt": "2026-12-11T12:04:14.678Z",
     "channel": {
      "id": "UCT368AKr2fFG6KT2Xy1KFgQ",
@@ -1222,14 +1244,15 @@
        "height": 360
       }
      }
-    ]
+    ],
+    "error": "HTTP 503: <!DOCTYPE html>\n<html lang=en>\n  <meta charset=utf-8>\n  <meta name=viewport content=\"initial-scale=1, minimum-scale=1, width=device-width\">\n  <title>Error 503 (Server Error)!!1</title>\n  <style>\n    *"
    }
   },
   "kenta-takizawa": {
    "youtube": {
-    "status": "ok",
+    "status": "unavailable",
     "source": "youtube-rss",
-    "fetchedAt": "2026-12-11T12:04:14.678Z",
+    "fetchedAt": "2026-12-12T05:55:15.789Z",
     "lastSuccessAt": "2026-12-11T12:04:14.678Z",
     "channel": {
      "id": "UCC7ka_zjdQQjgWoD7i0X-xw",
@@ -1269,14 +1292,15 @@
        "height": 360
       }
      }
-    ]
+    ],
+    "error": "HTTP 503: <!DOCTYPE html>\n<html lang=en>\n  <meta charset=utf-8>\n  <meta name=viewport content=\"initial-scale=1, minimum-scale=1, width=device-width\">\n  <title>Error 503 (Server Error)!!1</title>\n  <style>\n    *"
    }
   },
   "koji-takeda": {
    "youtube": {
-    "status": "ok",
+    "status": "unavailable",
     "source": "youtube-rss",
-    "fetchedAt": "2026-12-11T12:04:14.678Z",
+    "fetchedAt": "2026-12-12T05:55:15.789Z",
     "lastSuccessAt": "2026-12-11T12:04:14.678Z",
     "channel": {
      "id": "UCtSVXHc8d0OnmAs2j8tYCaQ",
@@ -1316,14 +1340,15 @@
        "height": 360
       }
      }
-    ]
+    ],
+    "error": "HTTP 503: <!DOCTYPE html>\n<html lang=en>\n  <meta charset=utf-8>\n  <meta name=viewport content=\"initial-scale=1, minimum-scale=1, width=device-width\">\n  <title>Error 503 (Server Error)!!1</title>\n  <style>\n    *"
    }
   },
   "kyohei-hagiwara": {
    "youtube": {
-    "status": "ok",
+    "status": "unavailable",
     "source": "youtube-rss",
-    "fetchedAt": "2026-12-11T12:04:14.678Z",
+    "fetchedAt": "2026-12-12T05:55:15.789Z",
     "lastSuccessAt": "2026-12-11T12:04:14.678Z",
     "channel": {
      "id": "UC9rOWpS7IMMsSxWUwXOT63Q",
@@ -1363,14 +1388,15 @@
        "height": 360
       }
      }
-    ]
+    ],
+    "error": "HTTP 503: <!DOCTYPE html>\n<html lang=en>\n  <meta charset=utf-8>\n  <meta name=viewport content=\"initial-scale=1, minimum-scale=1, width=device-width\">\n  <title>Error 503 (Server Error)!!1</title>\n  <style>\n    *"
    }
   },
   "kyoji-horiguchi": {
    "youtube": {
-    "status": "ok",
+    "status": "unavailable",
     "source": "youtube-rss",
-    "fetchedAt": "2026-12-11T12:04:14.678Z",
+    "fetchedAt": "2026-12-12T05:55:15.789Z",
     "lastSuccessAt": "2026-12-11T12:04:14.678Z",
     "channel": {
      "id": "UC-GUnpgY8Er056ZUI_CdDOA",
@@ -1410,14 +1436,15 @@
        "height": 360
       }
      }
-    ]
+    ],
+    "error": "HTTP 503: <!DOCTYPE html>\n<html lang=en>\n  <meta charset=utf-8>\n  <meta name=viewport content=\"initial-scale=1, minimum-scale=1, width=device-width\">\n  <title>Error 503 (Server Error)!!1</title>\n  <style>\n    *"
    }
   },
   "masanori-kanehara": {
    "youtube": {
-    "status": "ok",
+    "status": "unavailable",
     "source": "youtube-rss",
-    "fetchedAt": "2026-12-11T12:04:14.678Z",
+    "fetchedAt": "2026-12-12T05:55:15.789Z",
     "lastSuccessAt": "2026-12-11T12:04:14.678Z",
     "channel": {
      "id": "UCtX7oQLlXYNoqb2gdJ3s-nw",
@@ -1457,14 +1484,15 @@
        "height": 360
       }
      }
-    ]
+    ],
+    "error": "HTTP 503: <!DOCTYPE html>\n<html lang=en>\n  <meta charset=utf-8>\n  <meta name=viewport content=\"initial-scale=1, minimum-scale=1, width=device-width\">\n  <title>Error 503 (Server Error)!!1</title>\n  <style>\n    *"
    }
   },
   "miyuu-yamamoto": {
    "youtube": {
-    "status": "ok",
+    "status": "unavailable",
     "source": "youtube-rss",
-    "fetchedAt": "2026-12-11T12:04:14.678Z",
+    "fetchedAt": "2026-12-12T05:55:15.789Z",
     "lastSuccessAt": "2026-12-11T12:04:14.678Z",
     "channel": {
      "id": "UCrIE5fgn6W7X9wPxlEtFD1A",
@@ -1504,14 +1532,15 @@
        "height": 360
       }
      }
-    ]
+    ],
+    "error": "HTTP 503: <!DOCTYPE html>\n<html lang=en>\n  <meta charset=utf-8>\n  <meta name=viewport content=\"initial-scale=1, minimum-scale=1, width=device-width\">\n  <title>Error 503 (Server Error)!!1</title>\n  <style>\n    *"
    }
   },
   "peter-aerts": {
    "youtube": {
-    "status": "ok",
+    "status": "unavailable",
     "source": "youtube-rss",
-    "fetchedAt": "2026-12-11T12:04:14.678Z",
+    "fetchedAt": "2026-12-12T05:55:15.789Z",
     "lastSuccessAt": "2026-12-11T12:04:14.678Z",
     "channel": {
      "id": "UCyshG1Tyc7WrKYvODgJVygA",
@@ -1551,14 +1580,15 @@
        "height": 360
       }
      }
-    ]
+    ],
+    "error": "HTTP 503: <!DOCTYPE html>\n<html lang=en>\n  <meta charset=utf-8>\n  <meta name=viewport content=\"initial-scale=1, minimum-scale=1, width=device-width\">\n  <title>Error 503 (Server Error)!!1</title>\n  <style>\n    *"
    }
   },
   "rikuto-shirakawa": {
    "youtube": {
-    "status": "ok",
+    "status": "unavailable",
     "source": "youtube-rss",
-    "fetchedAt": "2026-12-11T12:04:14.678Z",
+    "fetchedAt": "2026-12-12T05:55:15.789Z",
     "lastSuccessAt": "2026-12-11T12:04:14.678Z",
     "channel": {
      "id": "UCW2I4DTIJBp4or4TOyhIIUw",
@@ -1598,14 +1628,15 @@
        "height": 360
       }
      }
-    ]
+    ],
+    "error": "HTTP 503: <!DOCTYPE html>\n<html lang=en>\n  <meta charset=utf-8>\n  <meta name=viewport content=\"initial-scale=1, minimum-scale=1, width=device-width\">\n  <title>Error 503 (Server Error)!!1</title>\n  <style>\n    *"
    }
   },
   "ryusei-ashizawa": {
    "youtube": {
-    "status": "ok",
+    "status": "unavailable",
     "source": "youtube-rss",
-    "fetchedAt": "2026-12-11T12:04:14.678Z",
+    "fetchedAt": "2026-12-12T05:55:15.789Z",
     "lastSuccessAt": "2026-12-11T12:04:14.678Z",
     "channel": {
      "id": "UCaAYPF-OGgKrKHb1_U4ui5A",
@@ -1645,14 +1676,15 @@
        "height": 360
       }
      }
-    ]
+    ],
+    "error": "HTTP 503: <!DOCTYPE html>\n<html lang=en>\n  <meta charset=utf-8>\n  <meta name=viewport content=\"initial-scale=1, minimum-scale=1, width=device-width\">\n  <title>Error 503 (Server Error)!!1</title>\n  <style>\n    *"
    }
   },
   "satoru-kitaoka": {
    "youtube": {
-    "status": "ok",
+    "status": "unavailable",
     "source": "youtube-rss",
-    "fetchedAt": "2026-12-11T12:04:14.678Z",
+    "fetchedAt": "2026-12-12T05:55:15.789Z",
     "lastSuccessAt": "2026-12-11T12:04:14.678Z",
     "channel": {
      "id": "UCRw27HCS5dvwM52O5t_cHFg",
@@ -1692,14 +1724,15 @@
        "height": 360
       }
      }
-    ]
+    ],
+    "error": "HTTP 503: <!DOCTYPE html>\n<html lang=en>\n  <meta charset=utf-8>\n  <meta name=viewport content=\"initial-scale=1, minimum-scale=1, width=device-width\">\n  <title>Error 503 (Server Error)!!1</title>\n  <style>\n    *"
    }
   },
   "shinobu-ota": {
    "youtube": {
-    "status": "ok",
+    "status": "unavailable",
     "source": "youtube-rss",
-    "fetchedAt": "2026-12-11T12:04:14.678Z",
+    "fetchedAt": "2026-12-12T05:55:15.789Z",
     "lastSuccessAt": "2026-12-11T12:04:14.678Z",
     "channel": {
      "id": "UCgdRu6t75tTmESoDl_tEHag",
@@ -1739,14 +1772,15 @@
        "height": 360
       }
      }
-    ]
+    ],
+    "error": "HTTP 503: <!DOCTYPE html>\n<html lang=en>\n  <meta charset=utf-8>\n  <meta name=viewport content=\"initial-scale=1, minimum-scale=1, width=device-width\">\n  <title>Error 503 (Server Error)!!1</title>\n  <style>\n    *"
    }
   },
   "shinya-aoki": {
    "youtube": {
-    "status": "ok",
+    "status": "unavailable",
     "source": "youtube-rss",
-    "fetchedAt": "2026-12-11T12:04:14.678Z",
+    "fetchedAt": "2026-12-12T05:55:15.789Z",
     "lastSuccessAt": "2026-12-11T12:04:14.678Z",
     "channel": {
      "id": "UCq4ivf-il6TuKib3I2WvjxA",
@@ -1786,14 +1820,15 @@
        "height": 360
       }
      }
-    ]
+    ],
+    "error": "HTTP 503: <!DOCTYPE html>\n<html lang=en>\n  <meta charset=utf-8>\n  <meta name=viewport content=\"initial-scale=1, minimum-scale=1, width=device-width\">\n  <title>Error 503 (Server Error)!!1</title>\n  <style>\n    *"
    }
   },
   "sho-patrick-usami": {
    "youtube": {
-    "status": "ok",
+    "status": "unavailable",
     "source": "youtube-rss",
-    "fetchedAt": "2026-12-11T12:04:14.678Z",
+    "fetchedAt": "2026-12-12T05:55:15.789Z",
     "lastSuccessAt": "2026-12-11T12:04:14.678Z",
     "channel": {
      "id": "UCHntD9saJbyPmrDvAAz7OOQ",
@@ -1833,14 +1868,15 @@
        "height": 360
       }
      }
-    ]
+    ],
+    "error": "HTTP 503: <!DOCTYPE html>\n<html lang=en>\n  <meta charset=utf-8>\n  <meta name=viewport content=\"initial-scale=1, minimum-scale=1, width=device-width\">\n  <title>Error 503 (Server Error)!!1</title>\n  <style>\n    *"
    }
   },
   "taisei-nishitani": {
    "youtube": {
-    "status": "ok",
+    "status": "unavailable",
     "source": "youtube-rss",
-    "fetchedAt": "2026-12-11T12:04:14.678Z",
+    "fetchedAt": "2026-12-12T05:55:15.789Z",
     "lastSuccessAt": "2026-12-11T12:04:14.678Z",
     "channel": {
      "id": "UCMbjPW4TQv01yJw_FxHlJhg",
@@ -1880,14 +1916,15 @@
        "height": 360
       }
      }
-    ]
+    ],
+    "error": "HTTP 503: <!DOCTYPE html>\n<html lang=en>\n  <meta charset=utf-8>\n  <meta name=viewport content=\"initial-scale=1, minimum-scale=1, width=device-width\">\n  <title>Error 503 (Server Error)!!1</title>\n  <style>\n    *"
    }
   },
   "takaki-soya": {
    "youtube": {
-    "status": "ok",
+    "status": "unavailable",
     "source": "youtube-rss",
-    "fetchedAt": "2026-12-11T12:04:14.678Z",
+    "fetchedAt": "2026-12-12T05:55:15.789Z",
     "lastSuccessAt": "2026-12-11T12:04:14.678Z",
     "channel": {
      "id": "UCcnZDXUNhpMiFmdZrNkgIAg",
@@ -1927,14 +1964,15 @@
        "height": 360
       }
      }
-    ]
+    ],
+    "error": "HTTP 503: <!DOCTYPE html>\n<html lang=en>\n  <meta charset=utf-8>\n  <meta name=viewport content=\"initial-scale=1, minimum-scale=1, width=device-width\">\n  <title>Error 503 (Server Error)!!1</title>\n  <style>\n    *"
    }
   },
   "tatsuya-kawajiri": {
    "youtube": {
-    "status": "ok",
+    "status": "unavailable",
     "source": "youtube-rss",
-    "fetchedAt": "2026-12-11T12:04:14.678Z",
+    "fetchedAt": "2026-12-12T05:55:15.789Z",
     "lastSuccessAt": "2026-12-11T12:04:14.678Z",
     "channel": {
      "id": "UCQSQTofrIsryeE-adiAKbiA",
@@ -1974,14 +2012,15 @@
        "height": 360
       }
      }
-    ]
+    ],
+    "error": "HTTP 503: <!DOCTYPE html>\n<html lang=en>\n  <meta charset=utf-8>\n  <meta name=viewport content=\"initial-scale=1, minimum-scale=1, width=device-width\">\n  <title>Error 503 (Server Error)!!1</title>\n  <style>\n    *"
    }
   },
   "tenshin-nasukawa": {
    "youtube": {
-    "status": "ok",
+    "status": "unavailable",
     "source": "youtube-rss",
-    "fetchedAt": "2026-12-11T12:04:14.678Z",
+    "fetchedAt": "2026-12-12T05:55:15.789Z",
     "lastSuccessAt": "2026-12-11T12:04:14.678Z",
     "channel": {
      "id": "UC_Y6rtEtWxf-7xn15ik1Z2g",
@@ -2021,14 +2060,15 @@
        "height": 360
       }
      }
-    ]
+    ],
+    "error": "HTTP 503: <!DOCTYPE html>\n<html lang=en>\n  <meta charset=utf-8>\n  <meta name=viewport content=\"initial-scale=1, minimum-scale=1, width=device-width\">\n  <title>Error 503 (Server Error)!!1</title>\n  <style>\n    *"
    }
   },
   "toki-tamaru": {
    "youtube": {
-    "status": "ok",
+    "status": "unavailable",
     "source": "youtube-rss",
-    "fetchedAt": "2026-12-11T12:04:14.678Z",
+    "fetchedAt": "2026-12-12T05:55:15.789Z",
     "lastSuccessAt": "2026-12-11T12:04:14.678Z",
     "channel": {
      "id": "UCVWaYVKObRJ6Nzi8xb7j7eQ",
@@ -2068,15 +2108,16 @@
        "height": 360
       }
      }
-    ]
+    ],
+    "error": "HTTP 503: <!DOCTYPE html>\n<html lang=en>\n  <meta charset=utf-8>\n  <meta name=viewport content=\"initial-scale=1, minimum-scale=1, width=device-width\">\n  <title>Error 503 (Server Error)!!1</title>\n  <style>\n    *"
    }
   },
   "ya-man": {
    "youtube": {
     "status": "ok",
     "source": "youtube-rss",
-    "fetchedAt": "2026-12-11T12:04:14.678Z",
-    "lastSuccessAt": "2026-12-11T12:04:14.678Z",
+    "fetchedAt": "2026-12-12T05:55:15.789Z",
+    "lastSuccessAt": "2026-12-12T05:55:15.789Z",
     "channel": {
      "id": "UCjTTrRFzE6DW1NA0QOFFciQ",
      "title": "翔んでやーまん"
@@ -2120,9 +2161,9 @@
   },
   "yoshinori-horie": {
    "youtube": {
-    "status": "ok",
+    "status": "unavailable",
     "source": "youtube-rss",
-    "fetchedAt": "2026-12-11T12:04:14.678Z",
+    "fetchedAt": "2026-12-12T05:55:15.789Z",
     "lastSuccessAt": "2026-12-11T12:04:14.678Z",
     "channel": {
      "id": "UCCpxmSVNPjgWSq5DTCby4aQ",
@@ -2162,14 +2203,15 @@
        "height": 360
       }
      }
-    ]
+    ],
+    "error": "HTTP 503: <!DOCTYPE html>\n<html lang=en>\n  <meta charset=utf-8>\n  <meta name=viewport content=\"initial-scale=1, minimum-scale=1, width=device-width\">\n  <title>Error 503 (Server Error)!!1</title>\n  <style>\n    *"
    }
   },
   "yusuke-yachi": {
    "youtube": {
-    "status": "ok",
+    "status": "unavailable",
     "source": "youtube-rss",
-    "fetchedAt": "2026-12-11T12:04:14.678Z",
+    "fetchedAt": "2026-12-12T05:55:15.789Z",
     "lastSuccessAt": "2026-12-11T12:04:14.678Z",
     "channel": {
      "id": "UC1sCMCM2yQqS3dggBcTbNSg",
@@ -2209,14 +2251,15 @@
        "height": 360
       }
      }
-    ]
+    ],
+    "error": "HTTP 503: <!DOCTYPE html>\n<html lang=en>\n  <meta charset=utf-8>\n  <meta name=viewport content=\"initial-scale=1, minimum-scale=1, width=device-width\">\n  <title>Error 503 (Server Error)!!1</title>\n  <style>\n    *"
    }
   },
   "yuta-kubo": {
    "youtube": {
-    "status": "ok",
+    "status": "unavailable",
     "source": "youtube-rss",
-    "fetchedAt": "2026-12-11T12:04:14.678Z",
+    "fetchedAt": "2026-12-12T05:55:15.789Z",
     "lastSuccessAt": "2026-12-11T12:04:14.678Z",
     "channel": {
      "id": "UC4S7FmJAcEJ_JubmjarL8kw",
@@ -2256,14 +2299,15 @@
        "height": 360
       }
      }
-    ]
+    ],
+    "error": "HTTP 503: <!DOCTYPE html>\n<html lang=en>\n  <meta charset=utf-8>\n  <meta name=viewport content=\"initial-scale=1, minimum-scale=1, width=device-width\">\n  <title>Error 503 (Server Error)!!1</title>\n  <style>\n    *"
    }
   },
   "yutaka-saito": {
    "youtube": {
-    "status": "ok",
+    "status": "unavailable",
     "source": "youtube-rss",
-    "fetchedAt": "2026-12-11T12:04:14.678Z",
+    "fetchedAt": "2026-12-12T05:55:15.789Z",
     "lastSuccessAt": "2026-12-11T12:04:14.678Z",
     "channel": {
      "id": "UCeK1fLPjfHJYZ-Ucr0VK4cw",
@@ -2303,7 +2347,8 @@
        "height": 360
       }
      }
-    ]
+    ],
+    "error": "HTTP 503: <!DOCTYPE html>\n<html lang=en>\n  <meta charset=utf-8>\n  <meta name=viewport content=\"initial-scale=1, minimum-scale=1, width=device-width\">\n  <title>Error 503 (Server Error)!!1</title>\n  <style>\n    *"
    }
   }
  }
