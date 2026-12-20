@@ -1,14 +1,14 @@
 {
  "version": 1,
- "generatedAt": "2026-12-20T06:29:33.702Z",
+ "generatedAt": "2026-12-20T13:28:05.555Z",
  "intervalMinutes": 60,
  "fighters": {
   "shinryu": {
    "youtube": {
-    "status": "unavailable",
+    "status": "ok",
     "source": "youtube-rss",
-    "fetchedAt": "2026-12-20T06:29:33.702Z",
-    "lastSuccessAt": "2026-12-20T01:06:35.557Z",
+    "fetchedAt": "2026-12-20T13:28:05.555Z",
+    "lastSuccessAt": "2026-12-20T13:28:05.555Z",
     "channel": {
      "id": "UCmfh-87a6MXbwpht28pyroA",
      "title": "神龍誠ちゃんねる"
@@ -47,21 +47,31 @@
        "height": 360
       }
      }
-    ],
-    "error": "HTTP 503: <!DOCTYPE html>\n<html lang=en>\n  <meta charset=utf-8>\n  <meta name=viewport content=\"initial-scale=1, minimum-scale=1, width=device-width\">\n  <title>Error 503 (Server Error)!!1</title>\n  <style>\n    *"
+    ]
    }
   },
   "ougikubo": {
    "youtube": {
-    "status": "unavailable",
+    "status": "ok",
     "source": "youtube-rss",
-    "fetchedAt": "2026-12-20T06:29:33.702Z",
-    "lastSuccessAt": "2026-12-20T01:06:35.557Z",
+    "fetchedAt": "2026-12-20T13:28:05.555Z",
+    "lastSuccessAt": "2026-12-20T13:28:05.555Z",
     "channel": {
      "id": "UC7vKmzcPgsVUJXtHWsGVq-A",
      "title": "扇久保博正 おぎちゃんねる。Ogichannel"
     },
     "videos": [
+     {
+      "id": "xtc06uJTaUM",
+      "title": "【超RIZIN.6】青木真也vs桜庭大世 勝敗予想 師走の尾張名古屋下剋上祭り",
+      "url": "https://www.youtube.com/watch?v=xtc06uJTaUM",
+      "publishedAt": "2026-12-20T09:00:16+00:00",
+      "thumbnail": {
+       "url": "https://i1.ytimg.com/vi/xtc06uJTaUM/hqdefault.jpg",
+       "width": 480,
+       "height": 360
+      }
+     },
      {
       "id": "rqv-gPRNYjA",
       "title": "【超RIZIN.6】ダニー・サバテロvs イリスベク・ティレノフ勝敗予想 師走の尾張名古屋下剋上祭り",
@@ -83,28 +93,16 @@
        "width": 480,
        "height": 360
       }
-     },
-     {
-      "id": "XhMZ8sF-MHw",
-      "title": "【超RIZIN.6】ヒロヤvs平本丈 勝敗予想 師走の尾張名古屋下剋上祭り",
-      "url": "https://www.youtube.com/watch?v=XhMZ8sF-MHw",
-      "publishedAt": "2026-12-16T10:00:13+00:00",
-      "thumbnail": {
-       "url": "https://i1.ytimg.com/vi/XhMZ8sF-MHw/hqdefault.jpg",
-       "width": 480,
-       "height": 360
-      }
      }
-    ],
-    "error": "HTTP 503: <!DOCTYPE html>\n<html lang=en>\n  <meta charset=utf-8>\n  <meta name=viewport content=\"initial-scale=1, minimum-scale=1, width=device-width\">\n  <title>Error 503 (Server Error)!!1</title>\n  <style>\n    *"
+    ]
    }
   },
   "inoue": {
    "youtube": {
-    "status": "unavailable",
+    "status": "ok",
     "source": "youtube-rss",
-    "fetchedAt": "2026-12-20T06:29:33.702Z",
-    "lastSuccessAt": "2026-12-20T01:06:35.557Z",
+    "fetchedAt": "2026-12-20T13:28:05.555Z",
+    "lastSuccessAt": "2026-12-20T13:28:05.555Z",
     "channel": {
      "id": "UCuLHbp1vovgv2JUdXdot_DA",
      "title": "【井上直樹】なおきっきちゃんねる"
@@ -143,16 +141,15 @@
        "height": 360
       }
      }
-    ],
-    "error": "HTTP 503: <!DOCTYPE html>\n<html lang=en>\n  <meta charset=utf-8>\n  <meta name=viewport content=\"initial-scale=1, minimum-scale=1, width=device-width\">\n  <title>Error 503 (Server Error)!!1</title>\n  <style>\n    *"
+    ]
    }
   },
   "motoya": {
    "youtube": {
-    "status": "unavailable",
+    "status": "ok",
     "source": "youtube-rss",
-    "fetchedAt": "2026-12-20T06:29:33.702Z",
-    "lastSuccessAt": "2026-12-20T01:06:35.557Z",
+    "fetchedAt": "2026-12-20T13:28:05.555Z",
+    "lastSuccessAt": "2026-12-20T13:28:05.555Z",
     "channel": {
      "id": "UCglmYU7sr0Vo-R7Wty1bkZQ",
      "title": "元谷友貴"
@@ -191,16 +188,15 @@
        "height": 360
       }
      }
-    ],
-    "error": "HTTP 503: <!DOCTYPE html>\n<html lang=en>\n  <meta charset=utf-8>\n  <meta name=viewport content=\"initial-scale=1, minimum-scale=1, width=device-width\">\n  <title>Error 503 (Server Error)!!1</title>\n  <style>\n    *"
+    ]
    }
   },
   "goto": {
    "youtube": {
-    "status": "unavailable",
+    "status": "ok",
     "source": "youtube-rss",
-    "fetchedAt": "2026-12-20T06:29:33.702Z",
-    "lastSuccessAt": "2026-12-20T01:06:35.557Z",
+    "fetchedAt": "2026-12-20T13:28:05.555Z",
+    "lastSuccessAt": "2026-12-20T13:28:05.555Z",
     "channel": {
      "id": "UC-n2WuHwVqEi338R-huj9cA",
      "title": "後藤丈治 JOJI GOTO"
@@ -239,16 +235,15 @@
        "height": 360
       }
      }
-    ],
-    "error": "HTTP 503: <!DOCTYPE html>\n<html lang=en>\n  <meta charset=utf-8>\n  <meta name=viewport content=\"initial-scale=1, minimum-scale=1, width=device-width\">\n  <title>Error 503 (Server Error)!!1</title>\n  <style>\n    *"
+    ]
    }
   },
   "asakura": {
    "youtube": {
     "status": "ok",
     "source": "youtube-rss",
-    "fetchedAt": "2026-12-20T06:29:33.702Z",
-    "lastSuccessAt": "2026-12-20T06:29:33.702Z",
+    "fetchedAt": "2026-12-20T13:28:05.555Z",
+    "lastSuccessAt": "2026-12-20T13:28:05.555Z",
     "channel": {
      "id": "UCJZVj2iBrdvbNc416i0V-UA",
      "title": "朝倉未来 Mikuru Asakura"
@@ -292,10 +287,10 @@
   },
   "koike": {
    "youtube": {
-    "status": "unavailable",
+    "status": "ok",
     "source": "youtube-rss",
-    "fetchedAt": "2026-12-20T06:29:33.702Z",
-    "lastSuccessAt": "2026-12-20T01:06:35.557Z",
+    "fetchedAt": "2026-12-20T13:28:05.555Z",
+    "lastSuccessAt": "2026-12-20T13:28:05.555Z",
     "channel": {
      "id": "UC2yf1R3Z48xe7faHhvhaVQA",
      "title": "Kleber Koikeクレベル コイケ"
@@ -334,16 +329,15 @@
        "height": 360
       }
      }
-    ],
-    "error": "HTTP 503: <!DOCTYPE html>\n<html lang=en>\n  <meta charset=utf-8>\n  <meta name=viewport content=\"initial-scale=1, minimum-scale=1, width=device-width\">\n  <title>Error 503 (Server Error)!!1</title>\n  <style>\n    *"
+    ]
    }
   },
   "akimoto": {
    "youtube": {
-    "status": "unavailable",
+    "status": "ok",
     "source": "youtube-rss",
-    "fetchedAt": "2026-12-20T06:29:33.702Z",
-    "lastSuccessAt": "2026-12-20T01:06:35.557Z",
+    "fetchedAt": "2026-12-20T13:28:05.555Z",
+    "lastSuccessAt": "2026-12-20T13:28:05.555Z",
     "channel": {
      "id": "UCd7FROEsP6LNEV3XT7TUFzg",
      "title": "秋元強真　Kyoma Akimoto"
@@ -382,21 +376,31 @@
        "height": 360
       }
      }
-    ],
-    "error": "HTTP 503: <!DOCTYPE html>\n<html lang=en>\n  <meta charset=utf-8>\n  <meta name=viewport content=\"initial-scale=1, minimum-scale=1, width=device-width\">\n  <title>Error 503 (Server Error)!!1</title>\n  <style>\n    *"
+    ]
    }
   },
   "suzuki": {
    "youtube": {
-    "status": "unavailable",
+    "status": "ok",
     "source": "youtube-rss",
-    "fetchedAt": "2026-12-20T06:29:33.702Z",
-    "lastSuccessAt": "2026-12-20T01:06:35.557Z",
+    "fetchedAt": "2026-12-20T13:28:05.555Z",
+    "lastSuccessAt": "2026-12-20T13:28:05.555Z",
     "channel": {
      "id": "UCqGGEgRROwOFdagbsKsh5OA",
      "title": "鈴木 千裕 Chihiro Suzuki"
     },
     "videos": [
+     {
+      "id": "sQALMU6XoJM",
+      "title": "ガチスパーの後ステーキハウスべラスで爆食！",
+      "url": "https://www.youtube.com/watch?v=sQALMU6XoJM",
+      "publishedAt": "2026-12-20T12:00:19+00:00",
+      "thumbnail": {
+       "url": "https://i4.ytimg.com/vi/sQALMU6XoJM/hqdefault.jpg",
+       "width": 480,
+       "height": 360
+      }
+     },
      {
       "id": "hTmsNKVq2nw",
       "title": "鈴木千裕、ついに復活！噂の『焼肉 銀うし』で肉を喰らいながら大いに叫ぶ！",
@@ -418,28 +422,16 @@
        "width": 480,
        "height": 360
       }
-     },
-     {
-      "id": "QwT_YA809Eo",
-      "title": "鈴木千裕、ついに復活！噂の『焼肉 銀うし』で肉を喰らいながら大いに叫ぶ！",
-      "url": "https://www.youtube.com/watch?v=QwT_YA809Eo",
-      "publishedAt": "2026-11-08T00:00:29+00:00",
-      "thumbnail": {
-       "url": "https://i2.ytimg.com/vi/QwT_YA809Eo/hqdefault.jpg",
-       "width": 480,
-       "height": 360
-      }
      }
-    ],
-    "error": "HTTP 503: <!DOCTYPE html>\n<html lang=en>\n  <meta charset=utf-8>\n  <meta name=viewport content=\"initial-scale=1, minimum-scale=1, width=device-width\">\n  <title>Error 503 (Server Error)!!1</title>\n  <style>\n    *"
+    ]
    }
   },
   "hiramoto": {
    "youtube": {
-    "status": "unavailable",
+    "status": "ok",
     "source": "youtube-rss",
-    "fetchedAt": "2026-12-20T06:29:33.702Z",
-    "lastSuccessAt": "2026-12-20T01:06:35.557Z",
+    "fetchedAt": "2026-12-20T13:28:05.555Z",
+    "lastSuccessAt": "2026-12-20T13:28:05.555Z",
     "channel": {
      "id": "UCmddHtZJvNrFdKJ9GBO401w",
      "title": "平本蓮  BLACKROSE"
@@ -478,16 +470,15 @@
        "height": 360
       }
      }
-    ],
-    "error": "HTTP 503: <!DOCTYPE html>\n<html lang=en>\n  <meta charset=utf-8>\n  <meta name=viewport content=\"initial-scale=1, minimum-scale=1, width=device-width\">\n  <title>Error 503 (Server Error)!!1</title>\n  <style>\n    *"
+    ]
    }
   },
   "satoshi": {
    "youtube": {
     "status": "ok",
     "source": "youtube-rss",
-    "fetchedAt": "2026-12-20T06:29:33.702Z",
-    "lastSuccessAt": "2026-12-20T06:29:33.702Z",
+    "fetchedAt": "2026-12-20T13:28:05.555Z",
+    "lastSuccessAt": "2026-12-20T13:28:05.555Z",
     "channel": {
      "id": "UC_y74TtJIX_ugYDBlYXxlxg",
      "title": "ホベルト サトシ ソウザ Roberto Satoshi Souza"
@@ -531,10 +522,10 @@
   },
   "izawa": {
    "youtube": {
-    "status": "unavailable",
+    "status": "ok",
     "source": "youtube-rss",
-    "fetchedAt": "2026-12-20T06:29:33.702Z",
-    "lastSuccessAt": "2026-12-20T01:06:35.557Z",
+    "fetchedAt": "2026-12-20T13:28:05.555Z",
+    "lastSuccessAt": "2026-12-20T13:28:05.555Z",
     "channel": {
      "id": "UCDXe3wEy3AfZOyMbIwXW9rw",
      "title": "伊澤星花と風我の姉弟ch"
@@ -573,16 +564,15 @@
        "height": 360
       }
      }
-    ],
-    "error": "HTTP 503: <!DOCTYPE html>\n<html lang=en>\n  <meta charset=utf-8>\n  <meta name=viewport content=\"initial-scale=1, minimum-scale=1, width=device-width\">\n  <title>Error 503 (Server Error)!!1</title>\n  <style>\n    *"
+    ]
    }
   },
   "n-donmai-kawabata": {
    "youtube": {
-    "status": "unavailable",
+    "status": "ok",
     "source": "youtube-rss",
-    "fetchedAt": "2026-12-20T06:29:33.702Z",
-    "lastSuccessAt": "2026-12-20T01:06:35.557Z",
+    "fetchedAt": "2026-12-20T13:28:05.555Z",
+    "lastSuccessAt": "2026-12-20T13:28:05.555Z",
     "channel": {
      "id": "UC2dMZ0-RekJkm4dQYnraW7g",
      "title": "川端龍【ドンマイ川端】"
@@ -621,16 +611,15 @@
        "height": 360
       }
      }
-    ],
-    "error": "HTTP 503: <!DOCTYPE html>\n<html lang=en>\n  <meta charset=utf-8>\n  <meta name=viewport content=\"initial-scale=1, minimum-scale=1, width=device-width\">\n  <title>Error 503 (Server Error)!!1</title>\n  <style>\n    *"
+    ]
    }
   },
   "ayaka-hamasaki": {
    "youtube": {
     "status": "ok",
     "source": "youtube-rss",
-    "fetchedAt": "2026-12-20T06:29:33.702Z",
-    "lastSuccessAt": "2026-12-20T06:29:33.702Z",
+    "fetchedAt": "2026-12-20T13:28:05.555Z",
+    "lastSuccessAt": "2026-12-20T13:28:05.555Z",
     "channel": {
      "id": "UCX4TiOv-KFfWglvlvLw0gtw",
      "title": "浜崎朱加channel"
@@ -674,10 +663,10 @@
   },
   "daichi-tomizawa": {
    "youtube": {
-    "status": "unavailable",
+    "status": "ok",
     "source": "youtube-rss",
-    "fetchedAt": "2026-12-20T06:29:33.702Z",
-    "lastSuccessAt": "2026-12-20T01:06:35.557Z",
+    "fetchedAt": "2026-12-20T13:28:05.555Z",
+    "lastSuccessAt": "2026-12-20T13:28:05.555Z",
     "channel": {
      "id": "UCbvMeXGcSb-v2m18LHkBigg",
      "title": "冨澤大智 Daichi Tomizawa"
@@ -716,16 +705,15 @@
        "height": 360
       }
      }
-    ],
-    "error": "HTTP 503: <!DOCTYPE html>\n<html lang=en>\n  <meta charset=utf-8>\n  <meta name=viewport content=\"initial-scale=1, minimum-scale=1, width=device-width\">\n  <title>Error 503 (Server Error)!!1</title>\n  <style>\n    *"
+    ]
    }
   },
   "erson-yamamoto": {
    "youtube": {
-    "status": "unavailable",
+    "status": "ok",
     "source": "youtube-rss",
-    "fetchedAt": "2026-12-20T06:29:33.702Z",
-    "lastSuccessAt": "2026-12-20T01:06:35.557Z",
+    "fetchedAt": "2026-12-20T13:28:05.555Z",
+    "lastSuccessAt": "2026-12-20T13:28:05.555Z",
     "channel": {
      "id": "UC8X3NozweVH39FytLWvIBmA",
      "title": "山本アーセン【本人】"
@@ -764,16 +752,15 @@
        "height": 360
       }
      }
-    ],
-    "error": "HTTP 503: <!DOCTYPE html>\n<html lang=en>\n  <meta charset=utf-8>\n  <meta name=viewport content=\"initial-scale=1, minimum-scale=1, width=device-width\">\n  <title>Error 503 (Server Error)!!1</title>\n  <style>\n    *"
+    ]
    }
   },
   "genji-umeno": {
    "youtube": {
-    "status": "unavailable",
+    "status": "ok",
     "source": "youtube-rss",
-    "fetchedAt": "2026-12-20T06:29:33.702Z",
-    "lastSuccessAt": "2026-12-20T01:06:35.557Z",
+    "fetchedAt": "2026-12-20T13:28:05.555Z",
+    "lastSuccessAt": "2026-12-20T13:28:05.555Z",
     "channel": {
      "id": "UCsFf0pNdtdFy7R76F0m3iOg",
      "title": "梅野源治 Genji Umeno"
@@ -812,16 +799,15 @@
        "height": 360
       }
      }
-    ],
-    "error": "HTTP 503: <!DOCTYPE html>\n<html lang=en>\n  <meta charset=utf-8>\n  <meta name=viewport content=\"initial-scale=1, minimum-scale=1, width=device-width\">\n  <title>Error 503 (Server Error)!!1</title>\n  <style>\n    *"
+    ]
    }
   },
   "hideki-sekine": {
    "youtube": {
-    "status": "unavailable",
+    "status": "ok",
     "source": "youtube-rss",
-    "fetchedAt": "2026-12-20T06:29:33.702Z",
-    "lastSuccessAt": "2026-12-20T01:06:35.557Z",
+    "fetchedAt": "2026-12-20T13:28:05.555Z",
+    "lastSuccessAt": "2026-12-20T13:28:05.555Z",
     "channel": {
      "id": "UCvG_RjzKKEwVzqPjDaWdkNA",
      "title": "シュレック関根 リングの魂"
@@ -860,16 +846,15 @@
        "height": 360
       }
      }
-    ],
-    "error": "HTTP 503: <!DOCTYPE html>\n<html lang=en>\n  <meta charset=utf-8>\n  <meta name=viewport content=\"initial-scale=1, minimum-scale=1, width=device-width\">\n  <title>Error 503 (Server Error)!!1</title>\n  <style>\n    *"
+    ]
    }
   },
   "hiroaki-suzuki": {
    "youtube": {
-    "status": "unavailable",
+    "status": "ok",
     "source": "youtube-rss",
-    "fetchedAt": "2026-12-20T06:29:33.702Z",
-    "lastSuccessAt": "2026-12-20T01:06:35.557Z",
+    "fetchedAt": "2026-12-20T13:28:05.555Z",
+    "lastSuccessAt": "2026-12-20T13:28:05.555Z",
     "channel": {
      "id": "UCDEQcn0d5hTOuJz-kJ-jWWg",
      "title": "怪物くんチャンネル ''KAIBUTSUKUN\""
@@ -908,16 +893,15 @@
        "height": 360
       }
      }
-    ],
-    "error": "HTTP 503: <!DOCTYPE html>\n<html lang=en>\n  <meta charset=utf-8>\n  <meta name=viewport content=\"initial-scale=1, minimum-scale=1, width=device-width\">\n  <title>Error 503 (Server Error)!!1</title>\n  <style>\n    *"
+    ]
    }
   },
   "hiroya-kondo": {
    "youtube": {
     "status": "ok",
     "source": "youtube-rss",
-    "fetchedAt": "2026-12-20T06:29:33.702Z",
-    "lastSuccessAt": "2026-12-20T06:29:33.702Z",
+    "fetchedAt": "2026-12-20T13:28:05.555Z",
+    "lastSuccessAt": "2026-12-20T13:28:05.555Z",
     "channel": {
      "id": "UCfCeMNcY3OjomqBPcBQhR5g",
      "title": "近藤大耶　ヒロヤ"
@@ -963,8 +947,8 @@
    "youtube": {
     "status": "ok",
     "source": "youtube-rss",
-    "fetchedAt": "2026-12-20T06:29:33.702Z",
-    "lastSuccessAt": "2026-12-20T06:29:33.702Z",
+    "fetchedAt": "2026-12-20T13:28:05.555Z",
+    "lastSuccessAt": "2026-12-20T13:28:05.555Z",
     "channel": {
      "id": "UCdseQUrKw20EliPDBEzV_LQ",
      "title": "髙谷裕之チャンネル"
@@ -1010,8 +994,8 @@
    "youtube": {
     "status": "ok",
     "source": "youtube-rss",
-    "fetchedAt": "2026-12-20T06:29:33.702Z",
-    "lastSuccessAt": "2026-12-20T06:29:33.702Z",
+    "fetchedAt": "2026-12-20T13:28:05.555Z",
+    "lastSuccessAt": "2026-12-20T13:28:05.555Z",
     "channel": {
      "id": "UCnHuySSxNFZXPfjXFUJlTQw",
      "title": "安井飛馬 チャンネル"
@@ -1055,10 +1039,10 @@
   },
   "juntaro-ushiku": {
    "youtube": {
-    "status": "unavailable",
+    "status": "ok",
     "source": "youtube-rss",
-    "fetchedAt": "2026-12-20T06:29:33.702Z",
-    "lastSuccessAt": "2026-12-20T01:06:35.557Z",
+    "fetchedAt": "2026-12-20T13:28:05.555Z",
+    "lastSuccessAt": "2026-12-20T13:28:05.555Z",
     "channel": {
      "id": "UCcZM76gUfS5geagIHNES-eA",
      "title": "牛久絢太郎 Juntaro Ushiku"
@@ -1097,16 +1081,15 @@
        "height": 360
       }
      }
-    ],
-    "error": "HTTP 503: <!DOCTYPE html>\n<html lang=en>\n  <meta charset=utf-8>\n  <meta name=viewport content=\"initial-scale=1, minimum-scale=1, width=device-width\">\n  <title>Error 503 (Server Error)!!1</title>\n  <style>\n    *"
+    ]
    }
   },
   "kai-asakura": {
    "youtube": {
-    "status": "unavailable",
+    "status": "ok",
     "source": "youtube-rss",
-    "fetchedAt": "2026-12-20T06:29:33.702Z",
-    "lastSuccessAt": "2026-12-20T01:06:35.557Z",
+    "fetchedAt": "2026-12-20T13:28:05.555Z",
+    "lastSuccessAt": "2026-12-20T13:28:05.555Z",
     "channel": {
      "id": "UCbqtn4vldMg5HjKims7MWfw",
      "title": "KAI Channel / 朝倉海"
@@ -1145,16 +1128,15 @@
        "height": 360
       }
      }
-    ],
-    "error": "HTTP 503: <!DOCTYPE html>\n<html lang=en>\n  <meta charset=utf-8>\n  <meta name=viewport content=\"initial-scale=1, minimum-scale=1, width=device-width\">\n  <title>Error 503 (Server Error)!!1</title>\n  <style>\n    *"
+    ]
    }
   },
   "kanna-asakura": {
    "youtube": {
     "status": "ok",
     "source": "youtube-rss",
-    "fetchedAt": "2026-12-20T06:29:33.702Z",
-    "lastSuccessAt": "2026-12-20T06:29:33.702Z",
+    "fetchedAt": "2026-12-20T13:28:05.555Z",
+    "lastSuccessAt": "2026-12-20T13:28:05.555Z",
     "channel": {
      "id": "UC1Fgn2YxBxviecK8QP7vsdg",
      "title": "浅倉カンナ"
@@ -1198,10 +1180,10 @@
   },
   "kazushi-sakuraba": {
    "youtube": {
-    "status": "unavailable",
+    "status": "ok",
     "source": "youtube-rss",
-    "fetchedAt": "2026-12-20T06:29:33.702Z",
-    "lastSuccessAt": "2026-12-20T01:06:35.557Z",
+    "fetchedAt": "2026-12-20T13:28:05.555Z",
+    "lastSuccessAt": "2026-12-20T13:28:05.555Z",
     "channel": {
      "id": "UCT368AKr2fFG6KT2Xy1KFgQ",
      "title": "SAKU39 - Kazushi Sakuraba Official Channel"
@@ -1240,16 +1222,15 @@
        "height": 360
       }
      }
-    ],
-    "error": "HTTP 503: <!DOCTYPE html>\n<html lang=en>\n  <meta charset=utf-8>\n  <meta name=viewport content=\"initial-scale=1, minimum-scale=1, width=device-width\">\n  <title>Error 503 (Server Error)!!1</title>\n  <style>\n    *"
+    ]
    }
   },
   "kenta-takizawa": {
    "youtube": {
-    "status": "unavailable",
+    "status": "ok",
     "source": "youtube-rss",
-    "fetchedAt": "2026-12-20T06:29:33.702Z",
-    "lastSuccessAt": "2026-12-20T01:06:35.557Z",
+    "fetchedAt": "2026-12-20T13:28:05.555Z",
+    "lastSuccessAt": "2026-12-20T13:28:05.555Z",
     "channel": {
      "id": "UCC7ka_zjdQQjgWoD7i0X-xw",
      "title": "瀧澤謙太"
@@ -1288,16 +1269,15 @@
        "height": 360
       }
      }
-    ],
-    "error": "HTTP 503: <!DOCTYPE html>\n<html lang=en>\n  <meta charset=utf-8>\n  <meta name=viewport content=\"initial-scale=1, minimum-scale=1, width=device-width\">\n  <title>Error 503 (Server Error)!!1</title>\n  <style>\n    *"
+    ]
    }
   },
   "koji-takeda": {
    "youtube": {
-    "status": "unavailable",
+    "status": "ok",
     "source": "youtube-rss",
-    "fetchedAt": "2026-12-20T06:29:33.702Z",
-    "lastSuccessAt": "2026-12-20T01:06:35.557Z",
+    "fetchedAt": "2026-12-20T13:28:05.555Z",
+    "lastSuccessAt": "2026-12-20T13:28:05.555Z",
     "channel": {
      "id": "UCtSVXHc8d0OnmAs2j8tYCaQ",
      "title": "武田光司チャンネル"
@@ -1336,16 +1316,15 @@
        "height": 360
       }
      }
-    ],
-    "error": "HTTP 503: <!DOCTYPE html>\n<html lang=en>\n  <meta charset=utf-8>\n  <meta name=viewport content=\"initial-scale=1, minimum-scale=1, width=device-width\">\n  <title>Error 503 (Server Error)!!1</title>\n  <style>\n    *"
+    ]
    }
   },
   "kyohei-hagiwara": {
    "youtube": {
-    "status": "unavailable",
+    "status": "ok",
     "source": "youtube-rss",
-    "fetchedAt": "2026-12-20T06:29:33.702Z",
-    "lastSuccessAt": "2026-12-20T01:06:35.557Z",
+    "fetchedAt": "2026-12-20T13:28:05.555Z",
+    "lastSuccessAt": "2026-12-20T13:28:05.555Z",
     "channel": {
      "id": "UC9rOWpS7IMMsSxWUwXOT63Q",
      "title": "Kyohei Hagiwara -萩原京平-"
@@ -1384,21 +1363,31 @@
        "height": 360
       }
      }
-    ],
-    "error": "HTTP 503: <!DOCTYPE html>\n<html lang=en>\n  <meta charset=utf-8>\n  <meta name=viewport content=\"initial-scale=1, minimum-scale=1, width=device-width\">\n  <title>Error 503 (Server Error)!!1</title>\n  <style>\n    *"
+    ]
    }
   },
   "kyoji-horiguchi": {
    "youtube": {
-    "status": "unavailable",
+    "status": "ok",
     "source": "youtube-rss",
-    "fetchedAt": "2026-12-20T06:29:33.702Z",
-    "lastSuccessAt": "2026-12-20T01:06:35.557Z",
+    "fetchedAt": "2026-12-20T13:28:05.555Z",
+    "lastSuccessAt": "2026-12-20T13:28:05.555Z",
     "channel": {
      "id": "UC-GUnpgY8Er056ZUI_CdDOA",
      "title": "堀口恭司 Kyoji Horiguchi"
     },
     "videos": [
+     {
+      "id": "pJ-b2JTE8vw",
+      "title": "【試合後密着】総合格闘家 堀口恭司の休暇の過ごし方をお届けします🇯🇵",
+      "url": "https://www.youtube.com/watch?v=pJ-b2JTE8vw",
+      "publishedAt": "2026-12-20T09:56:26+00:00",
+      "thumbnail": {
+       "url": "https://i1.ytimg.com/vi/pJ-b2JTE8vw/hqdefault.jpg",
+       "width": 480,
+       "height": 360
+      }
+     },
      {
       "id": "tmXQ3T9EqWc",
       "title": "【超緊急】UFC日本イベント開催が公式発表されました！",
@@ -1420,28 +1409,16 @@
        "width": 480,
        "height": 360
       }
-     },
-     {
-      "id": "ZueMZovAEgc",
-      "title": "【試合直後】石渡さんが「ファンの総意」を伝えに来てくれました！w",
-      "url": "https://www.youtube.com/watch?v=ZueMZovAEgc",
-      "publishedAt": "2026-11-29T11:00:43+00:00",
-      "thumbnail": {
-       "url": "https://i3.ytimg.com/vi/ZueMZovAEgc/hqdefault.jpg",
-       "width": 480,
-       "height": 360
-      }
      }
-    ],
-    "error": "HTTP 503: <!DOCTYPE html>\n<html lang=en>\n  <meta charset=utf-8>\n  <meta name=viewport content=\"initial-scale=1, minimum-scale=1, width=device-width\">\n  <title>Error 503 (Server Error)!!1</title>\n  <style>\n    *"
+    ]
    }
   },
   "masanori-kanehara": {
    "youtube": {
-    "status": "unavailable",
+    "status": "ok",
     "source": "youtube-rss",
-    "fetchedAt": "2026-12-20T06:29:33.702Z",
-    "lastSuccessAt": "2026-12-20T01:06:35.557Z",
+    "fetchedAt": "2026-12-20T13:28:05.555Z",
+    "lastSuccessAt": "2026-12-20T13:28:05.555Z",
     "channel": {
      "id": "UCtX7oQLlXYNoqb2gdJ3s-nw",
      "title": "金原正徳の金ちゃんTV"
@@ -1480,16 +1457,15 @@
        "height": 360
       }
      }
-    ],
-    "error": "HTTP 503: <!DOCTYPE html>\n<html lang=en>\n  <meta charset=utf-8>\n  <meta name=viewport content=\"initial-scale=1, minimum-scale=1, width=device-width\">\n  <title>Error 503 (Server Error)!!1</title>\n  <style>\n    *"
+    ]
    }
   },
   "miyuu-yamamoto": {
    "youtube": {
-    "status": "unavailable",
+    "status": "ok",
     "source": "youtube-rss",
-    "fetchedAt": "2026-12-20T06:29:33.702Z",
-    "lastSuccessAt": "2026-12-20T01:06:35.557Z",
+    "fetchedAt": "2026-12-20T13:28:05.555Z",
+    "lastSuccessAt": "2026-12-20T13:28:05.555Z",
     "channel": {
      "id": "UCrIE5fgn6W7X9wPxlEtFD1A",
      "title": "山本美憂 MiyuuYamamoto"
@@ -1528,21 +1504,42 @@
        "height": 360
       }
      }
-    ],
-    "error": "HTTP 503: <!DOCTYPE html>\n<html lang=en>\n  <meta charset=utf-8>\n  <meta name=viewport content=\"initial-scale=1, minimum-scale=1, width=device-width\">\n  <title>Error 503 (Server Error)!!1</title>\n  <style>\n    *"
+    ]
    }
   },
   "peter-aerts": {
    "youtube": {
     "status": "ok",
     "source": "youtube-rss",
-    "fetchedAt": "2026-12-20T06:29:33.702Z",
-    "lastSuccessAt": "2026-12-20T06:29:33.702Z",
+    "fetchedAt": "2026-12-20T13:28:05.555Z",
+    "lastSuccessAt": "2026-12-20T13:28:05.555Z",
     "channel": {
      "id": "UCyshG1Tyc7WrKYvODgJVygA",
      "title": "Peter Aerts Channel / アーツチャンネル"
     },
     "videos": [
+     {
+      "id": "C_FLAd0L-2g",
+      "title": "Takeru & Yuki Yoza | New video out now!",
+      "url": "https://www.youtube.com/watch?v=C_FLAd0L-2g",
+      "publishedAt": "2026-12-20T11:00:15+00:00",
+      "thumbnail": {
+       "url": "https://i4.ytimg.com/vi/C_FLAd0L-2g/hqdefault.jpg",
+       "width": 480,
+       "height": 360
+      }
+     },
+     {
+      "id": "maeS3t5CbLU",
+      "title": "Japan 3 | Meeting Takeru & Yuki Yoza at Vasileus Gym!",
+      "url": "https://www.youtube.com/watch?v=maeS3t5CbLU",
+      "publishedAt": "2026-12-20T09:00:39+00:00",
+      "thumbnail": {
+       "url": "https://i2.ytimg.com/vi/maeS3t5CbLU/hqdefault.jpg",
+       "width": 480,
+       "height": 360
+      }
+     },
      {
       "id": "M3cLo5g7Fo4",
       "title": "How K-1 was born | Ishii Kancho",
@@ -1553,38 +1550,16 @@
        "width": 480,
        "height": 360
       }
-     },
-     {
-      "id": "saZGlwWqupI",
-      "title": "What does Peter Aerts grab at 7-Eleven?",
-      "url": "https://www.youtube.com/watch?v=saZGlwWqupI",
-      "publishedAt": "2026-12-17T09:00:19+00:00",
-      "thumbnail": {
-       "url": "https://i4.ytimg.com/vi/saZGlwWqupI/hqdefault.jpg",
-       "width": 480,
-       "height": 360
-      }
-     },
-     {
-      "id": "jYFPOja3LFQ",
-      "title": "Darryl Verdonk in action at K-1 Japan",
-      "url": "https://www.youtube.com/watch?v=jYFPOja3LFQ",
-      "publishedAt": "2026-12-16T11:00:15+00:00",
-      "thumbnail": {
-       "url": "https://i3.ytimg.com/vi/jYFPOja3LFQ/hqdefault.jpg",
-       "width": 480,
-       "height": 360
-      }
      }
     ]
    }
   },
   "rikuto-shirakawa": {
    "youtube": {
-    "status": "unavailable",
+    "status": "ok",
     "source": "youtube-rss",
-    "fetchedAt": "2026-12-20T06:29:33.702Z",
-    "lastSuccessAt": "2026-12-20T01:06:35.557Z",
+    "fetchedAt": "2026-12-20T13:28:05.555Z",
+    "lastSuccessAt": "2026-12-20T13:28:05.555Z",
     "channel": {
      "id": "UCW2I4DTIJBp4or4TOyhIIUw",
      "title": "りくちゅ〜ぶ 【白川 陸斗】"
@@ -1623,16 +1598,15 @@
        "height": 360
       }
      }
-    ],
-    "error": "HTTP 503: <!DOCTYPE html>\n<html lang=en>\n  <meta charset=utf-8>\n  <meta name=viewport content=\"initial-scale=1, minimum-scale=1, width=device-width\">\n  <title>Error 503 (Server Error)!!1</title>\n  <style>\n    *"
+    ]
    }
   },
   "ryusei-ashizawa": {
    "youtube": {
-    "status": "unavailable",
+    "status": "ok",
     "source": "youtube-rss",
-    "fetchedAt": "2026-12-20T06:29:33.702Z",
-    "lastSuccessAt": "2026-12-20T01:06:35.557Z",
+    "fetchedAt": "2026-12-20T13:28:05.555Z",
+    "lastSuccessAt": "2026-12-20T13:28:05.555Z",
     "channel": {
      "id": "UCaAYPF-OGgKrKHb1_U4ui5A",
      "title": "芦澤竜誠"
@@ -1671,16 +1645,15 @@
        "height": 360
       }
      }
-    ],
-    "error": "HTTP 503: <!DOCTYPE html>\n<html lang=en>\n  <meta charset=utf-8>\n  <meta name=viewport content=\"initial-scale=1, minimum-scale=1, width=device-width\">\n  <title>Error 503 (Server Error)!!1</title>\n  <style>\n    *"
+    ]
    }
   },
   "satoru-kitaoka": {
    "youtube": {
-    "status": "unavailable",
+    "status": "ok",
     "source": "youtube-rss",
-    "fetchedAt": "2026-12-20T06:29:33.702Z",
-    "lastSuccessAt": "2026-12-20T01:06:35.557Z",
+    "fetchedAt": "2026-12-20T13:28:05.555Z",
+    "lastSuccessAt": "2026-12-20T13:28:05.555Z",
     "channel": {
      "id": "UCRw27HCS5dvwM52O5t_cHFg",
      "title": "北岡悟"
@@ -1719,16 +1692,15 @@
        "height": 360
       }
      }
-    ],
-    "error": "HTTP 503: <!DOCTYPE html>\n<html lang=en>\n  <meta charset=utf-8>\n  <meta name=viewport content=\"initial-scale=1, minimum-scale=1, width=device-width\">\n  <title>Error 503 (Server Error)!!1</title>\n  <style>\n    *"
+    ]
    }
   },
   "shinobu-ota": {
    "youtube": {
-    "status": "unavailable",
+    "status": "ok",
     "source": "youtube-rss",
-    "fetchedAt": "2026-12-20T06:29:33.702Z",
-    "lastSuccessAt": "2026-12-20T01:06:35.557Z",
+    "fetchedAt": "2026-12-20T13:28:05.555Z",
+    "lastSuccessAt": "2026-12-20T13:28:05.555Z",
     "channel": {
      "id": "UCgdRu6t75tTmESoDl_tEHag",
      "title": "太田忍Ota Shinobu"
@@ -1767,21 +1739,31 @@
        "height": 360
       }
      }
-    ],
-    "error": "HTTP 503: <!DOCTYPE html>\n<html lang=en>\n  <meta charset=utf-8>\n  <meta name=viewport content=\"initial-scale=1, minimum-scale=1, width=device-width\">\n  <title>Error 503 (Server Error)!!1</title>\n  <style>\n    *"
+    ]
    }
   },
   "shinya-aoki": {
    "youtube": {
-    "status": "unavailable",
+    "status": "ok",
     "source": "youtube-rss",
-    "fetchedAt": "2026-12-20T06:29:33.702Z",
-    "lastSuccessAt": "2026-12-20T01:06:35.557Z",
+    "fetchedAt": "2026-12-20T13:28:05.555Z",
+    "lastSuccessAt": "2026-12-20T13:28:05.555Z",
     "channel": {
      "id": "UCq4ivf-il6TuKib3I2WvjxA",
      "title": "青木真也  [ SHINYA AOKI ] チャンネル"
     },
     "videos": [
+     {
+      "id": "7jiN46HCVBI",
+      "title": "朝倉未来のタイトルマッチの立役者は俺だ！青木真也が語るグスタボ戦と勝敗予想",
+      "url": "https://www.youtube.com/watch?v=7jiN46HCVBI",
+      "publishedAt": "2026-12-20T09:00:16+00:00",
+      "thumbnail": {
+       "url": "https://i4.ytimg.com/vi/7jiN46HCVBI/hqdefault.jpg",
+       "width": 480,
+       "height": 360
+      }
+     },
      {
       "id": "9VIZAXZzkMI",
       "title": "【RIZIN大晦日】秋元強真はシェイドゥラエフに勝てるのか？挑戦は早すぎるのか？？青木真也が語る勝ち筋",
@@ -1803,28 +1785,16 @@
        "width": 480,
        "height": 360
       }
-     },
-     {
-      "id": "0ywe6Z9BS3A",
-      "title": "俺たちが生きた日本格闘技の20年。修斗のファイトマネーは〇〇円だった!?【青木真也×川尻達也 前編】",
-      "url": "https://www.youtube.com/watch?v=0ywe6Z9BS3A",
-      "publishedAt": "2026-12-16T09:00:31+00:00",
-      "thumbnail": {
-       "url": "https://i1.ytimg.com/vi/0ywe6Z9BS3A/hqdefault.jpg",
-       "width": 480,
-       "height": 360
-      }
      }
-    ],
-    "error": "HTTP 503: <!DOCTYPE html>\n<html lang=en>\n  <meta charset=utf-8>\n  <meta name=viewport content=\"initial-scale=1, minimum-scale=1, width=device-width\">\n  <title>Error 503 (Server Error)!!1</title>\n  <style>\n    *"
+    ]
    }
   },
   "sho-patrick-usami": {
    "youtube": {
-    "status": "unavailable",
+    "status": "ok",
     "source": "youtube-rss",
-    "fetchedAt": "2026-12-20T06:29:33.702Z",
-    "lastSuccessAt": "2026-12-20T01:06:35.557Z",
+    "fetchedAt": "2026-12-20T13:28:05.555Z",
+    "lastSuccessAt": "2026-12-20T13:28:05.555Z",
     "channel": {
      "id": "UCHntD9saJbyPmrDvAAz7OOQ",
      "title": "宇佐美　正　パトリック"
@@ -1863,16 +1833,15 @@
        "height": 360
       }
      }
-    ],
-    "error": "HTTP 503: <!DOCTYPE html>\n<html lang=en>\n  <meta charset=utf-8>\n  <meta name=viewport content=\"initial-scale=1, minimum-scale=1, width=device-width\">\n  <title>Error 503 (Server Error)!!1</title>\n  <style>\n    *"
+    ]
    }
   },
   "taisei-nishitani": {
    "youtube": {
     "status": "ok",
     "source": "youtube-rss",
-    "fetchedAt": "2026-12-20T06:29:33.702Z",
-    "lastSuccessAt": "2026-12-20T06:29:33.702Z",
+    "fetchedAt": "2026-12-20T13:28:05.555Z",
+    "lastSuccessAt": "2026-12-20T13:28:05.555Z",
     "channel": {
      "id": "UCMbjPW4TQv01yJw_FxHlJhg",
      "title": "西谷大成のギャンブルちゃんねる"
@@ -1918,8 +1887,8 @@
    "youtube": {
     "status": "ok",
     "source": "youtube-rss",
-    "fetchedAt": "2026-12-20T06:29:33.702Z",
-    "lastSuccessAt": "2026-12-20T06:29:33.702Z",
+    "fetchedAt": "2026-12-20T13:28:05.555Z",
+    "lastSuccessAt": "2026-12-20T13:28:05.555Z",
     "channel": {
      "id": "UCcnZDXUNhpMiFmdZrNkgIAg",
      "title": "征矢貴は穏やかに生きたい  Takaki Soya"
@@ -1963,10 +1932,10 @@
   },
   "tatsuya-kawajiri": {
    "youtube": {
-    "status": "unavailable",
+    "status": "ok",
     "source": "youtube-rss",
-    "fetchedAt": "2026-12-20T06:29:33.702Z",
-    "lastSuccessAt": "2026-12-20T01:06:35.557Z",
+    "fetchedAt": "2026-12-20T13:28:05.555Z",
+    "lastSuccessAt": "2026-12-20T13:28:05.555Z",
     "channel": {
      "id": "UCQSQTofrIsryeE-adiAKbiA",
      "title": "川尻達也のじりラジオ"
@@ -2005,21 +1974,31 @@
        "height": 360
       }
      }
-    ],
-    "error": "HTTP 503: <!DOCTYPE html>\n<html lang=en>\n  <meta charset=utf-8>\n  <meta name=viewport content=\"initial-scale=1, minimum-scale=1, width=device-width\">\n  <title>Error 503 (Server Error)!!1</title>\n  <style>\n    *"
+    ]
    }
   },
   "tenshin-nasukawa": {
    "youtube": {
-    "status": "unavailable",
+    "status": "ok",
     "source": "youtube-rss",
-    "fetchedAt": "2026-12-20T06:29:33.702Z",
-    "lastSuccessAt": "2026-12-20T01:06:35.557Z",
+    "fetchedAt": "2026-12-20T13:28:05.555Z",
+    "lastSuccessAt": "2026-12-20T13:28:05.555Z",
     "channel": {
      "id": "UC_Y6rtEtWxf-7xn15ik1Z2g",
      "title": "那須川天心非公式チャンネル"
     },
     "videos": [
+     {
+      "id": "fviKpAaqqM8",
+      "title": "M-1グランプリ 真空ジェシカが優勝した瞬間 未来バージョン",
+      "url": "https://www.youtube.com/watch?v=fviKpAaqqM8",
+      "publishedAt": "2026-12-20T13:19:16+00:00",
+      "thumbnail": {
+       "url": "https://i3.ytimg.com/vi/fviKpAaqqM8/hqdefault.jpg",
+       "width": 480,
+       "height": 360
+      }
+     },
      {
       "id": "BUFPtkI3V0A",
       "title": "まさかの初コラボ！今後について対談しました！",
@@ -2041,28 +2020,16 @@
        "width": 480,
        "height": 360
       }
-     },
-     {
-      "id": "icF6pHiExdQ",
-      "title": "皆さん待望の質問コーナー！！(クリスマスバージョン)",
-      "url": "https://www.youtube.com/watch?v=icF6pHiExdQ",
-      "publishedAt": "2026-12-10T00:48:18+00:00",
-      "thumbnail": {
-       "url": "https://i2.ytimg.com/vi/icF6pHiExdQ/hqdefault.jpg",
-       "width": 480,
-       "height": 360
-      }
      }
-    ],
-    "error": "HTTP 503: <!DOCTYPE html>\n<html lang=en>\n  <meta charset=utf-8>\n  <meta name=viewport content=\"initial-scale=1, minimum-scale=1, width=device-width\">\n  <title>Error 503 (Server Error)!!1</title>\n  <style>\n    *"
+    ]
    }
   },
   "toki-tamaru": {
    "youtube": {
     "status": "ok",
     "source": "youtube-rss",
-    "fetchedAt": "2026-12-20T06:29:33.702Z",
-    "lastSuccessAt": "2026-12-20T06:29:33.702Z",
+    "fetchedAt": "2026-12-20T13:28:05.555Z",
+    "lastSuccessAt": "2026-12-20T13:28:05.555Z",
     "channel": {
      "id": "UCVWaYVKObRJ6Nzi8xb7j7eQ",
      "title": "ときたまるーむ / 田丸辰"
@@ -2106,10 +2073,10 @@
   },
   "ya-man": {
    "youtube": {
-    "status": "unavailable",
+    "status": "ok",
     "source": "youtube-rss",
-    "fetchedAt": "2026-12-20T06:29:33.702Z",
-    "lastSuccessAt": "2026-12-20T01:06:35.557Z",
+    "fetchedAt": "2026-12-20T13:28:05.555Z",
+    "lastSuccessAt": "2026-12-20T13:28:05.555Z",
     "channel": {
      "id": "UCjTTrRFzE6DW1NA0QOFFciQ",
      "title": "翔んでやーまん"
@@ -2148,16 +2115,15 @@
        "height": 360
       }
      }
-    ],
-    "error": "HTTP 503: <!DOCTYPE html>\n<html lang=en>\n  <meta charset=utf-8>\n  <meta name=viewport content=\"initial-scale=1, minimum-scale=1, width=device-width\">\n  <title>Error 503 (Server Error)!!1</title>\n  <style>\n    *"
+    ]
    }
   },
   "yoshinori-horie": {
    "youtube": {
-    "status": "unavailable",
+    "status": "ok",
     "source": "youtube-rss",
-    "fetchedAt": "2026-12-20T06:29:33.702Z",
-    "lastSuccessAt": "2026-12-20T01:06:35.557Z",
+    "fetchedAt": "2026-12-20T13:28:05.555Z",
+    "lastSuccessAt": "2026-12-20T13:28:05.555Z",
     "channel": {
      "id": "UCCpxmSVNPjgWSq5DTCby4aQ",
      "title": "堀江圭功 よっちゃんねる"
@@ -2196,16 +2162,15 @@
        "height": 360
       }
      }
-    ],
-    "error": "HTTP 503: <!DOCTYPE html>\n<html lang=en>\n  <meta charset=utf-8>\n  <meta name=viewport content=\"initial-scale=1, minimum-scale=1, width=device-width\">\n  <title>Error 503 (Server Error)!!1</title>\n  <style>\n    *"
+    ]
    }
   },
   "yusuke-yachi": {
    "youtube": {
     "status": "ok",
     "source": "youtube-rss",
-    "fetchedAt": "2026-12-20T06:29:33.702Z",
-    "lastSuccessAt": "2026-12-20T06:29:33.702Z",
+    "fetchedAt": "2026-12-20T13:28:05.555Z",
+    "lastSuccessAt": "2026-12-20T13:28:05.555Z",
     "channel": {
      "id": "UC1sCMCM2yQqS3dggBcTbNSg",
      "title": "矢地祐介 Yusuke Yachi"
@@ -2249,10 +2214,10 @@
   },
   "yuta-kubo": {
    "youtube": {
-    "status": "unavailable",
+    "status": "ok",
     "source": "youtube-rss",
-    "fetchedAt": "2026-12-20T06:29:33.702Z",
-    "lastSuccessAt": "2026-12-20T01:06:35.557Z",
+    "fetchedAt": "2026-12-20T13:28:05.555Z",
+    "lastSuccessAt": "2026-12-20T13:28:05.555Z",
     "channel": {
      "id": "UC4S7FmJAcEJ_JubmjarL8kw",
      "title": "久保優太ちゃんねる"
@@ -2291,16 +2256,15 @@
        "height": 360
       }
      }
-    ],
-    "error": "HTTP 503: <!DOCTYPE html>\n<html lang=en>\n  <meta charset=utf-8>\n  <meta name=viewport content=\"initial-scale=1, minimum-scale=1, width=device-width\">\n  <title>Error 503 (Server Error)!!1</title>\n  <style>\n    *"
+    ]
    }
   },
   "yutaka-saito": {
    "youtube": {
-    "status": "unavailable",
+    "status": "ok",
     "source": "youtube-rss",
-    "fetchedAt": "2026-12-20T06:29:33.702Z",
-    "lastSuccessAt": "2026-12-20T01:06:35.557Z",
+    "fetchedAt": "2026-12-20T13:28:05.555Z",
+    "lastSuccessAt": "2026-12-20T13:28:05.555Z",
     "channel": {
      "id": "UCeK1fLPjfHJYZ-Ucr0VK4cw",
      "title": "斎藤裕"
@@ -2339,8 +2303,7 @@
        "height": 360
       }
      }
-    ],
-    "error": "HTTP 503: <!DOCTYPE html>\n<html lang=en>\n  <meta charset=utf-8>\n  <meta name=viewport content=\"initial-scale=1, minimum-scale=1, width=device-width\">\n  <title>Error 503 (Server Error)!!1</title>\n  <style>\n    *"
+    ]
    }
   }
  }
