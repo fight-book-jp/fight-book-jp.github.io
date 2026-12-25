@@ -1,285 +1,5 @@
 [
  {
-  "at": "2026-12-20T06:29:33.702Z",
-  "fighter": "yuta-kubo",
-  "source": "youtube",
-  "status": "unavailable",
-  "message": "HTTP 503: <!DOCTYPE html>\n<html lang=en>\n  <meta charset=utf-8>\n  <meta name=viewport content=\"initial-scale=1, minimum-scale=1, width=device-width\">\n  <title>Error 503 (Server Error)!!1</title>\n  <style>\n    *"
- },
- {
-  "at": "2026-12-20T06:29:33.702Z",
-  "fighter": "yutaka-saito",
-  "source": "youtube",
-  "status": "unavailable",
-  "message": "HTTP 503: <!DOCTYPE html>\n<html lang=en>\n  <meta charset=utf-8>\n  <meta name=viewport content=\"initial-scale=1, minimum-scale=1, width=device-width\">\n  <title>Error 503 (Server Error)!!1</title>\n  <style>\n    *"
- },
- {
-  "at": "2026-12-24T03:23:09.332Z",
-  "fighter": "shinryu",
-  "source": "youtube",
-  "status": "unavailable",
-  "message": "HTTP 503: <!DOCTYPE html>\n<html lang=en>\n  <meta charset=utf-8>\n  <meta name=viewport content=\"initial-scale=1, minimum-scale=1, width=device-width\">\n  <title>Error 503 (Server Error)!!1</title>\n  <style>\n    *"
- },
- {
-  "at": "2026-12-24T03:23:09.332Z",
-  "fighter": "ougikubo",
-  "source": "youtube",
-  "status": "unavailable",
-  "message": "HTTP 503: <!DOCTYPE html>\n<html lang=en>\n  <meta charset=utf-8>\n  <meta name=viewport content=\"initial-scale=1, minimum-scale=1, width=device-width\">\n  <title>Error 503 (Server Error)!!1</title>\n  <style>\n    *"
- },
- {
-  "at": "2026-12-24T03:23:09.332Z",
-  "fighter": "inoue",
-  "source": "youtube",
-  "status": "unavailable",
-  "message": "HTTP 503: <!DOCTYPE html>\n<html lang=en>\n  <meta charset=utf-8>\n  <meta name=viewport content=\"initial-scale=1, minimum-scale=1, width=device-width\">\n  <title>Error 503 (Server Error)!!1</title>\n  <style>\n    *"
- },
- {
-  "at": "2026-12-24T03:23:09.332Z",
-  "fighter": "motoya",
-  "source": "youtube",
-  "status": "unavailable",
-  "message": "HTTP 503: <!DOCTYPE html>\n<html lang=en>\n  <meta charset=utf-8>\n  <meta name=viewport content=\"initial-scale=1, minimum-scale=1, width=device-width\">\n  <title>Error 503 (Server Error)!!1</title>\n  <style>\n    *"
- },
- {
-  "at": "2026-12-24T03:23:09.332Z",
-  "fighter": "goto",
-  "source": "youtube",
-  "status": "unavailable",
-  "message": "HTTP 503: <!DOCTYPE html>\n<html lang=en>\n  <meta charset=utf-8>\n  <meta name=viewport content=\"initial-scale=1, minimum-scale=1, width=device-width\">\n  <title>Error 503 (Server Error)!!1</title>\n  <style>\n    *"
- },
- {
-  "at": "2026-12-24T03:23:09.332Z",
-  "fighter": "asakura",
-  "source": "youtube",
-  "status": "unavailable",
-  "message": "HTTP 503: <!DOCTYPE html>\n<html lang=en>\n  <meta charset=utf-8>\n  <meta name=viewport content=\"initial-scale=1, minimum-scale=1, width=device-width\">\n  <title>Error 503 (Server Error)!!1</title>\n  <style>\n    *"
- },
- {
-  "at": "2026-12-24T03:23:09.332Z",
-  "fighter": "koike",
-  "source": "youtube",
-  "status": "unavailable",
-  "message": "HTTP 503: <!DOCTYPE html>\n<html lang=en>\n  <meta charset=utf-8>\n  <meta name=viewport content=\"initial-scale=1, minimum-scale=1, width=device-width\">\n  <title>Error 503 (Server Error)!!1</title>\n  <style>\n    *"
- },
- {
-  "at": "2026-12-24T03:23:09.332Z",
-  "fighter": "akimoto",
-  "source": "youtube",
-  "status": "unavailable",
-  "message": "HTTP 503: <!DOCTYPE html>\n<html lang=en>\n  <meta charset=utf-8>\n  <meta name=viewport content=\"initial-scale=1, minimum-scale=1, width=device-width\">\n  <title>Error 503 (Server Error)!!1</title>\n  <style>\n    *"
- },
- {
-  "at": "2026-12-24T03:23:09.332Z",
-  "fighter": "suzuki",
-  "source": "youtube",
-  "status": "unavailable",
-  "message": "HTTP 503: <!DOCTYPE html>\n<html lang=en>\n  <meta charset=utf-8>\n  <meta name=viewport content=\"initial-scale=1, minimum-scale=1, width=device-width\">\n  <title>Error 503 (Server Error)!!1</title>\n  <style>\n    *"
- },
- {
-  "at": "2026-12-24T03:23:09.332Z",
-  "fighter": "hiramoto",
-  "source": "youtube",
-  "status": "unavailable",
-  "message": "HTTP 503: <!DOCTYPE html>\n<html lang=en>\n  <meta charset=utf-8>\n  <meta name=viewport content=\"initial-scale=1, minimum-scale=1, width=device-width\">\n  <title>Error 503 (Server Error)!!1</title>\n  <style>\n    *"
- },
- {
-  "at": "2026-12-24T03:23:09.332Z",
-  "fighter": "satoshi",
-  "source": "youtube",
-  "status": "unavailable",
-  "message": "HTTP 503: <!DOCTYPE html>\n<html lang=en>\n  <meta charset=utf-8>\n  <meta name=viewport content=\"initial-scale=1, minimum-scale=1, width=device-width\">\n  <title>Error 503 (Server Error)!!1</title>\n  <style>\n    *"
- },
- {
-  "at": "2026-12-24T03:23:09.332Z",
-  "fighter": "izawa",
-  "source": "youtube",
-  "status": "unavailable",
-  "message": "HTTP 503: <!DOCTYPE html>\n<html lang=en>\n  <meta charset=utf-8>\n  <meta name=viewport content=\"initial-scale=1, minimum-scale=1, width=device-width\">\n  <title>Error 503 (Server Error)!!1</title>\n  <style>\n    *"
- },
- {
-  "at": "2026-12-24T03:23:09.332Z",
-  "fighter": "n-donmai-kawabata",
-  "source": "youtube",
-  "status": "unavailable",
-  "message": "HTTP 503: <!DOCTYPE html>\n<html lang=en>\n  <meta charset=utf-8>\n  <meta name=viewport content=\"initial-scale=1, minimum-scale=1, width=device-width\">\n  <title>Error 503 (Server Error)!!1</title>\n  <style>\n    *"
- },
- {
-  "at": "2026-12-24T03:23:09.332Z",
-  "fighter": "ayaka-hamasaki",
-  "source": "youtube",
-  "status": "unavailable",
-  "message": "HTTP 503: <!DOCTYPE html>\n<html lang=en>\n  <meta charset=utf-8>\n  <meta name=viewport content=\"initial-scale=1, minimum-scale=1, width=device-width\">\n  <title>Error 503 (Server Error)!!1</title>\n  <style>\n    *"
- },
- {
-  "at": "2026-12-24T03:23:09.332Z",
-  "fighter": "daichi-tomizawa",
-  "source": "youtube",
-  "status": "unavailable",
-  "message": "HTTP 503: <!DOCTYPE html>\n<html lang=en>\n  <meta charset=utf-8>\n  <meta name=viewport content=\"initial-scale=1, minimum-scale=1, width=device-width\">\n  <title>Error 503 (Server Error)!!1</title>\n  <style>\n    *"
- },
- {
-  "at": "2026-12-24T03:23:09.332Z",
-  "fighter": "erson-yamamoto",
-  "source": "youtube",
-  "status": "unavailable",
-  "message": "HTTP 503: <!DOCTYPE html>\n<html lang=en>\n  <meta charset=utf-8>\n  <meta name=viewport content=\"initial-scale=1, minimum-scale=1, width=device-width\">\n  <title>Error 503 (Server Error)!!1</title>\n  <style>\n    *"
- },
- {
-  "at": "2026-12-24T03:23:09.332Z",
-  "fighter": "genji-umeno",
-  "source": "youtube",
-  "status": "unavailable",
-  "message": "HTTP 503: <!DOCTYPE html>\n<html lang=en>\n  <meta charset=utf-8>\n  <meta name=viewport content=\"initial-scale=1, minimum-scale=1, width=device-width\">\n  <title>Error 503 (Server Error)!!1</title>\n  <style>\n    *"
- },
- {
-  "at": "2026-12-24T03:23:09.332Z",
-  "fighter": "hideki-sekine",
-  "source": "youtube",
-  "status": "unavailable",
-  "message": "HTTP 503: <!DOCTYPE html>\n<html lang=en>\n  <meta charset=utf-8>\n  <meta name=viewport content=\"initial-scale=1, minimum-scale=1, width=device-width\">\n  <title>Error 503 (Server Error)!!1</title>\n  <style>\n    *"
- },
- {
-  "at": "2026-12-24T03:23:09.332Z",
-  "fighter": "hiroaki-suzuki",
-  "source": "youtube",
-  "status": "unavailable",
-  "message": "HTTP 503: <!DOCTYPE html>\n<html lang=en>\n  <meta charset=utf-8>\n  <meta name=viewport content=\"initial-scale=1, minimum-scale=1, width=device-width\">\n  <title>Error 503 (Server Error)!!1</title>\n  <style>\n    *"
- },
- {
-  "at": "2026-12-24T03:23:09.332Z",
-  "fighter": "hiroya-kondo",
-  "source": "youtube",
-  "status": "unavailable",
-  "message": "HTTP 503: <!DOCTYPE html>\n<html lang=en>\n  <meta charset=utf-8>\n  <meta name=viewport content=\"initial-scale=1, minimum-scale=1, width=device-width\">\n  <title>Error 503 (Server Error)!!1</title>\n  <style>\n    *"
- },
- {
-  "at": "2026-12-24T03:23:09.332Z",
-  "fighter": "hiroyuki-takaya",
-  "source": "youtube",
-  "status": "unavailable",
-  "message": "HTTP 503: <!DOCTYPE html>\n<html lang=en>\n  <meta charset=utf-8>\n  <meta name=viewport content=\"initial-scale=1, minimum-scale=1, width=device-width\">\n  <title>Error 503 (Server Error)!!1</title>\n  <style>\n    *"
- },
- {
-  "at": "2026-12-24T03:23:09.332Z",
-  "fighter": "hyuma-yasui",
-  "source": "youtube",
-  "status": "unavailable",
-  "message": "HTTP 503: <!DOCTYPE html>\n<html lang=en>\n  <meta charset=utf-8>\n  <meta name=viewport content=\"initial-scale=1, minimum-scale=1, width=device-width\">\n  <title>Error 503 (Server Error)!!1</title>\n  <style>\n    *"
- },
- {
-  "at": "2026-12-24T03:23:09.332Z",
-  "fighter": "juntaro-ushiku",
-  "source": "youtube",
-  "status": "unavailable",
-  "message": "HTTP 503: <!DOCTYPE html>\n<html lang=en>\n  <meta charset=utf-8>\n  <meta name=viewport content=\"initial-scale=1, minimum-scale=1, width=device-width\">\n  <title>Error 503 (Server Error)!!1</title>\n  <style>\n    *"
- },
- {
-  "at": "2026-12-24T03:23:09.332Z",
-  "fighter": "kai-asakura",
-  "source": "youtube",
-  "status": "unavailable",
-  "message": "HTTP 503: <!DOCTYPE html>\n<html lang=en>\n  <meta charset=utf-8>\n  <meta name=viewport content=\"initial-scale=1, minimum-scale=1, width=device-width\">\n  <title>Error 503 (Server Error)!!1</title>\n  <style>\n    *"
- },
- {
-  "at": "2026-12-24T03:23:09.332Z",
-  "fighter": "kanna-asakura",
-  "source": "youtube",
-  "status": "unavailable",
-  "message": "HTTP 503: <!DOCTYPE html>\n<html lang=en>\n  <meta charset=utf-8>\n  <meta name=viewport content=\"initial-scale=1, minimum-scale=1, width=device-width\">\n  <title>Error 503 (Server Error)!!1</title>\n  <style>\n    *"
- },
- {
-  "at": "2026-12-24T03:23:09.332Z",
-  "fighter": "kazushi-sakuraba",
-  "source": "youtube",
-  "status": "unavailable",
-  "message": "HTTP 503: <!DOCTYPE html>\n<html lang=en>\n  <meta charset=utf-8>\n  <meta name=viewport content=\"initial-scale=1, minimum-scale=1, width=device-width\">\n  <title>Error 503 (Server Error)!!1</title>\n  <style>\n    *"
- },
- {
-  "at": "2026-12-24T03:23:09.332Z",
-  "fighter": "kenta-takizawa",
-  "source": "youtube",
-  "status": "unavailable",
-  "message": "HTTP 503: <!DOCTYPE html>\n<html lang=en>\n  <meta charset=utf-8>\n  <meta name=viewport content=\"initial-scale=1, minimum-scale=1, width=device-width\">\n  <title>Error 503 (Server Error)!!1</title>\n  <style>\n    *"
- },
- {
-  "at": "2026-12-24T03:23:09.332Z",
-  "fighter": "koji-takeda",
-  "source": "youtube",
-  "status": "unavailable",
-  "message": "HTTP 503: <!DOCTYPE html>\n<html lang=en>\n  <meta charset=utf-8>\n  <meta name=viewport content=\"initial-scale=1, minimum-scale=1, width=device-width\">\n  <title>Error 503 (Server Error)!!1</title>\n  <style>\n    *"
- },
- {
-  "at": "2026-12-24T03:23:09.332Z",
-  "fighter": "kyohei-hagiwara",
-  "source": "youtube",
-  "status": "unavailable",
-  "message": "HTTP 503: <!DOCTYPE html>\n<html lang=en>\n  <meta charset=utf-8>\n  <meta name=viewport content=\"initial-scale=1, minimum-scale=1, width=device-width\">\n  <title>Error 503 (Server Error)!!1</title>\n  <style>\n    *"
- },
- {
-  "at": "2026-12-24T03:23:09.332Z",
-  "fighter": "kyoji-horiguchi",
-  "source": "youtube",
-  "status": "unavailable",
-  "message": "HTTP 503: <!DOCTYPE html>\n<html lang=en>\n  <meta charset=utf-8>\n  <meta name=viewport content=\"initial-scale=1, minimum-scale=1, width=device-width\">\n  <title>Error 503 (Server Error)!!1</title>\n  <style>\n    *"
- },
- {
-  "at": "2026-12-24T03:23:09.332Z",
-  "fighter": "masanori-kanehara",
-  "source": "youtube",
-  "status": "unavailable",
-  "message": "HTTP 503: <!DOCTYPE html>\n<html lang=en>\n  <meta charset=utf-8>\n  <meta name=viewport content=\"initial-scale=1, minimum-scale=1, width=device-width\">\n  <title>Error 503 (Server Error)!!1</title>\n  <style>\n    *"
- },
- {
-  "at": "2026-12-24T03:23:09.332Z",
-  "fighter": "miyuu-yamamoto",
-  "source": "youtube",
-  "status": "unavailable",
-  "message": "HTTP 503: <!DOCTYPE html>\n<html lang=en>\n  <meta charset=utf-8>\n  <meta name=viewport content=\"initial-scale=1, minimum-scale=1, width=device-width\">\n  <title>Error 503 (Server Error)!!1</title>\n  <style>\n    *"
- },
- {
-  "at": "2026-12-24T03:23:09.332Z",
-  "fighter": "peter-aerts",
-  "source": "youtube",
-  "status": "unavailable",
-  "message": "HTTP 503: <!DOCTYPE html>\n<html lang=en>\n  <meta charset=utf-8>\n  <meta name=viewport content=\"initial-scale=1, minimum-scale=1, width=device-width\">\n  <title>Error 503 (Server Error)!!1</title>\n  <style>\n    *"
- },
- {
-  "at": "2026-12-24T03:23:09.332Z",
-  "fighter": "rikuto-shirakawa",
-  "source": "youtube",
-  "status": "unavailable",
-  "message": "HTTP 503: <!DOCTYPE html>\n<html lang=en>\n  <meta charset=utf-8>\n  <meta name=viewport content=\"initial-scale=1, minimum-scale=1, width=device-width\">\n  <title>Error 503 (Server Error)!!1</title>\n  <style>\n    *"
- },
- {
-  "at": "2026-12-24T03:23:09.332Z",
-  "fighter": "ryusei-ashizawa",
-  "source": "youtube",
-  "status": "unavailable",
-  "message": "HTTP 503: <!DOCTYPE html>\n<html lang=en>\n  <meta charset=utf-8>\n  <meta name=viewport content=\"initial-scale=1, minimum-scale=1, width=device-width\">\n  <title>Error 503 (Server Error)!!1</title>\n  <style>\n    *"
- },
- {
-  "at": "2026-12-24T03:23:09.332Z",
-  "fighter": "satoru-kitaoka",
-  "source": "youtube",
-  "status": "unavailable",
-  "message": "HTTP 503: <!DOCTYPE html>\n<html lang=en>\n  <meta charset=utf-8>\n  <meta name=viewport content=\"initial-scale=1, minimum-scale=1, width=device-width\">\n  <title>Error 503 (Server Error)!!1</title>\n  <style>\n    *"
- },
- {
-  "at": "2026-12-24T03:23:09.332Z",
-  "fighter": "shinobu-ota",
-  "source": "youtube",
-  "status": "unavailable",
-  "message": "HTTP 503: <!DOCTYPE html>\n<html lang=en>\n  <meta charset=utf-8>\n  <meta name=viewport content=\"initial-scale=1, minimum-scale=1, width=device-width\">\n  <title>Error 503 (Server Error)!!1</title>\n  <style>\n    *"
- },
- {
-  "at": "2026-12-24T03:23:09.332Z",
-  "fighter": "shinya-aoki",
-  "source": "youtube",
-  "status": "unavailable",
-  "message": "HTTP 503: <!DOCTYPE html>\n<html lang=en>\n  <meta charset=utf-8>\n  <meta name=viewport content=\"initial-scale=1, minimum-scale=1, width=device-width\">\n  <title>Error 503 (Server Error)!!1</title>\n  <style>\n    *"
- },
- {
   "at": "2026-12-24T03:23:09.332Z",
   "fighter": "sho-patrick-usami",
   "source": "youtube",
@@ -344,6 +64,286 @@
  },
  {
   "at": "2026-12-24T03:23:09.332Z",
+  "fighter": "yutaka-saito",
+  "source": "youtube",
+  "status": "unavailable",
+  "message": "HTTP 503: <!DOCTYPE html>\n<html lang=en>\n  <meta charset=utf-8>\n  <meta name=viewport content=\"initial-scale=1, minimum-scale=1, width=device-width\">\n  <title>Error 503 (Server Error)!!1</title>\n  <style>\n    *"
+ },
+ {
+  "at": "2026-12-25T06:16:15.976Z",
+  "fighter": "shinryu",
+  "source": "youtube",
+  "status": "unavailable",
+  "message": "HTTP 503: <!DOCTYPE html>\n<html lang=en>\n  <meta charset=utf-8>\n  <meta name=viewport content=\"initial-scale=1, minimum-scale=1, width=device-width\">\n  <title>Error 503 (Server Error)!!1</title>\n  <style>\n    *"
+ },
+ {
+  "at": "2026-12-25T06:16:15.976Z",
+  "fighter": "ougikubo",
+  "source": "youtube",
+  "status": "unavailable",
+  "message": "HTTP 503: <!DOCTYPE html>\n<html lang=en>\n  <meta charset=utf-8>\n  <meta name=viewport content=\"initial-scale=1, minimum-scale=1, width=device-width\">\n  <title>Error 503 (Server Error)!!1</title>\n  <style>\n    *"
+ },
+ {
+  "at": "2026-12-25T06:16:15.976Z",
+  "fighter": "inoue",
+  "source": "youtube",
+  "status": "unavailable",
+  "message": "HTTP 503: <!DOCTYPE html>\n<html lang=en>\n  <meta charset=utf-8>\n  <meta name=viewport content=\"initial-scale=1, minimum-scale=1, width=device-width\">\n  <title>Error 503 (Server Error)!!1</title>\n  <style>\n    *"
+ },
+ {
+  "at": "2026-12-25T06:16:15.976Z",
+  "fighter": "motoya",
+  "source": "youtube",
+  "status": "unavailable",
+  "message": "HTTP 503: <!DOCTYPE html>\n<html lang=en>\n  <meta charset=utf-8>\n  <meta name=viewport content=\"initial-scale=1, minimum-scale=1, width=device-width\">\n  <title>Error 503 (Server Error)!!1</title>\n  <style>\n    *"
+ },
+ {
+  "at": "2026-12-25T06:16:15.976Z",
+  "fighter": "asakura",
+  "source": "youtube",
+  "status": "unavailable",
+  "message": "HTTP 503: <!DOCTYPE html>\n<html lang=en>\n  <meta charset=utf-8>\n  <meta name=viewport content=\"initial-scale=1, minimum-scale=1, width=device-width\">\n  <title>Error 503 (Server Error)!!1</title>\n  <style>\n    *"
+ },
+ {
+  "at": "2026-12-25T06:16:15.976Z",
+  "fighter": "koike",
+  "source": "youtube",
+  "status": "unavailable",
+  "message": "HTTP 503: <!DOCTYPE html>\n<html lang=en>\n  <meta charset=utf-8>\n  <meta name=viewport content=\"initial-scale=1, minimum-scale=1, width=device-width\">\n  <title>Error 503 (Server Error)!!1</title>\n  <style>\n    *"
+ },
+ {
+  "at": "2026-12-25T06:16:15.976Z",
+  "fighter": "akimoto",
+  "source": "youtube",
+  "status": "unavailable",
+  "message": "HTTP 503: <!DOCTYPE html>\n<html lang=en>\n  <meta charset=utf-8>\n  <meta name=viewport content=\"initial-scale=1, minimum-scale=1, width=device-width\">\n  <title>Error 503 (Server Error)!!1</title>\n  <style>\n    *"
+ },
+ {
+  "at": "2026-12-25T06:16:15.976Z",
+  "fighter": "suzuki",
+  "source": "youtube",
+  "status": "unavailable",
+  "message": "HTTP 503: <!DOCTYPE html>\n<html lang=en>\n  <meta charset=utf-8>\n  <meta name=viewport content=\"initial-scale=1, minimum-scale=1, width=device-width\">\n  <title>Error 503 (Server Error)!!1</title>\n  <style>\n    *"
+ },
+ {
+  "at": "2026-12-25T06:16:15.976Z",
+  "fighter": "izawa",
+  "source": "youtube",
+  "status": "unavailable",
+  "message": "HTTP 503: <!DOCTYPE html>\n<html lang=en>\n  <meta charset=utf-8>\n  <meta name=viewport content=\"initial-scale=1, minimum-scale=1, width=device-width\">\n  <title>Error 503 (Server Error)!!1</title>\n  <style>\n    *"
+ },
+ {
+  "at": "2026-12-25T06:16:15.976Z",
+  "fighter": "n-donmai-kawabata",
+  "source": "youtube",
+  "status": "unavailable",
+  "message": "HTTP 503: <!DOCTYPE html>\n<html lang=en>\n  <meta charset=utf-8>\n  <meta name=viewport content=\"initial-scale=1, minimum-scale=1, width=device-width\">\n  <title>Error 503 (Server Error)!!1</title>\n  <style>\n    *"
+ },
+ {
+  "at": "2026-12-25T06:16:15.976Z",
+  "fighter": "ayaka-hamasaki",
+  "source": "youtube",
+  "status": "unavailable",
+  "message": "HTTP 503: <!DOCTYPE html>\n<html lang=en>\n  <meta charset=utf-8>\n  <meta name=viewport content=\"initial-scale=1, minimum-scale=1, width=device-width\">\n  <title>Error 503 (Server Error)!!1</title>\n  <style>\n    *"
+ },
+ {
+  "at": "2026-12-25T06:16:15.976Z",
+  "fighter": "daichi-tomizawa",
+  "source": "youtube",
+  "status": "unavailable",
+  "message": "HTTP 503: <!DOCTYPE html>\n<html lang=en>\n  <meta charset=utf-8>\n  <meta name=viewport content=\"initial-scale=1, minimum-scale=1, width=device-width\">\n  <title>Error 503 (Server Error)!!1</title>\n  <style>\n    *"
+ },
+ {
+  "at": "2026-12-25T06:16:15.976Z",
+  "fighter": "erson-yamamoto",
+  "source": "youtube",
+  "status": "unavailable",
+  "message": "HTTP 503: <!DOCTYPE html>\n<html lang=en>\n  <meta charset=utf-8>\n  <meta name=viewport content=\"initial-scale=1, minimum-scale=1, width=device-width\">\n  <title>Error 503 (Server Error)!!1</title>\n  <style>\n    *"
+ },
+ {
+  "at": "2026-12-25T06:16:15.976Z",
+  "fighter": "genji-umeno",
+  "source": "youtube",
+  "status": "unavailable",
+  "message": "HTTP 503: <!DOCTYPE html>\n<html lang=en>\n  <meta charset=utf-8>\n  <meta name=viewport content=\"initial-scale=1, minimum-scale=1, width=device-width\">\n  <title>Error 503 (Server Error)!!1</title>\n  <style>\n    *"
+ },
+ {
+  "at": "2026-12-25T06:16:15.976Z",
+  "fighter": "hideki-sekine",
+  "source": "youtube",
+  "status": "unavailable",
+  "message": "HTTP 503: <!DOCTYPE html>\n<html lang=en>\n  <meta charset=utf-8>\n  <meta name=viewport content=\"initial-scale=1, minimum-scale=1, width=device-width\">\n  <title>Error 503 (Server Error)!!1</title>\n  <style>\n    *"
+ },
+ {
+  "at": "2026-12-25T06:16:15.976Z",
+  "fighter": "hiroaki-suzuki",
+  "source": "youtube",
+  "status": "unavailable",
+  "message": "HTTP 503: <!DOCTYPE html>\n<html lang=en>\n  <meta charset=utf-8>\n  <meta name=viewport content=\"initial-scale=1, minimum-scale=1, width=device-width\">\n  <title>Error 503 (Server Error)!!1</title>\n  <style>\n    *"
+ },
+ {
+  "at": "2026-12-25T06:16:15.976Z",
+  "fighter": "hiroya-kondo",
+  "source": "youtube",
+  "status": "unavailable",
+  "message": "HTTP 503: <!DOCTYPE html>\n<html lang=en>\n  <meta charset=utf-8>\n  <meta name=viewport content=\"initial-scale=1, minimum-scale=1, width=device-width\">\n  <title>Error 503 (Server Error)!!1</title>\n  <style>\n    *"
+ },
+ {
+  "at": "2026-12-25T06:16:15.976Z",
+  "fighter": "hiroyuki-takaya",
+  "source": "youtube",
+  "status": "unavailable",
+  "message": "HTTP 503: <!DOCTYPE html>\n<html lang=en>\n  <meta charset=utf-8>\n  <meta name=viewport content=\"initial-scale=1, minimum-scale=1, width=device-width\">\n  <title>Error 503 (Server Error)!!1</title>\n  <style>\n    *"
+ },
+ {
+  "at": "2026-12-25T06:16:15.976Z",
+  "fighter": "hyuma-yasui",
+  "source": "youtube",
+  "status": "unavailable",
+  "message": "HTTP 503: <!DOCTYPE html>\n<html lang=en>\n  <meta charset=utf-8>\n  <meta name=viewport content=\"initial-scale=1, minimum-scale=1, width=device-width\">\n  <title>Error 503 (Server Error)!!1</title>\n  <style>\n    *"
+ },
+ {
+  "at": "2026-12-25T06:16:15.976Z",
+  "fighter": "juntaro-ushiku",
+  "source": "youtube",
+  "status": "unavailable",
+  "message": "HTTP 503: <!DOCTYPE html>\n<html lang=en>\n  <meta charset=utf-8>\n  <meta name=viewport content=\"initial-scale=1, minimum-scale=1, width=device-width\">\n  <title>Error 503 (Server Error)!!1</title>\n  <style>\n    *"
+ },
+ {
+  "at": "2026-12-25T06:16:15.976Z",
+  "fighter": "kai-asakura",
+  "source": "youtube",
+  "status": "unavailable",
+  "message": "HTTP 503: <!DOCTYPE html>\n<html lang=en>\n  <meta charset=utf-8>\n  <meta name=viewport content=\"initial-scale=1, minimum-scale=1, width=device-width\">\n  <title>Error 503 (Server Error)!!1</title>\n  <style>\n    *"
+ },
+ {
+  "at": "2026-12-25T06:16:15.976Z",
+  "fighter": "kanna-asakura",
+  "source": "youtube",
+  "status": "unavailable",
+  "message": "HTTP 503: <!DOCTYPE html>\n<html lang=en>\n  <meta charset=utf-8>\n  <meta name=viewport content=\"initial-scale=1, minimum-scale=1, width=device-width\">\n  <title>Error 503 (Server Error)!!1</title>\n  <style>\n    *"
+ },
+ {
+  "at": "2026-12-25T06:16:15.976Z",
+  "fighter": "kazushi-sakuraba",
+  "source": "youtube",
+  "status": "unavailable",
+  "message": "HTTP 503: <!DOCTYPE html>\n<html lang=en>\n  <meta charset=utf-8>\n  <meta name=viewport content=\"initial-scale=1, minimum-scale=1, width=device-width\">\n  <title>Error 503 (Server Error)!!1</title>\n  <style>\n    *"
+ },
+ {
+  "at": "2026-12-25T06:16:15.976Z",
+  "fighter": "kenta-takizawa",
+  "source": "youtube",
+  "status": "unavailable",
+  "message": "HTTP 503: <!DOCTYPE html>\n<html lang=en>\n  <meta charset=utf-8>\n  <meta name=viewport content=\"initial-scale=1, minimum-scale=1, width=device-width\">\n  <title>Error 503 (Server Error)!!1</title>\n  <style>\n    *"
+ },
+ {
+  "at": "2026-12-25T06:16:15.976Z",
+  "fighter": "masanori-kanehara",
+  "source": "youtube",
+  "status": "unavailable",
+  "message": "HTTP 503: <!DOCTYPE html>\n<html lang=en>\n  <meta charset=utf-8>\n  <meta name=viewport content=\"initial-scale=1, minimum-scale=1, width=device-width\">\n  <title>Error 503 (Server Error)!!1</title>\n  <style>\n    *"
+ },
+ {
+  "at": "2026-12-25T06:16:15.976Z",
+  "fighter": "miyuu-yamamoto",
+  "source": "youtube",
+  "status": "unavailable",
+  "message": "HTTP 503: <!DOCTYPE html>\n<html lang=en>\n  <meta charset=utf-8>\n  <meta name=viewport content=\"initial-scale=1, minimum-scale=1, width=device-width\">\n  <title>Error 503 (Server Error)!!1</title>\n  <style>\n    *"
+ },
+ {
+  "at": "2026-12-25T06:16:15.976Z",
+  "fighter": "rikuto-shirakawa",
+  "source": "youtube",
+  "status": "unavailable",
+  "message": "HTTP 503: <!DOCTYPE html>\n<html lang=en>\n  <meta charset=utf-8>\n  <meta name=viewport content=\"initial-scale=1, minimum-scale=1, width=device-width\">\n  <title>Error 503 (Server Error)!!1</title>\n  <style>\n    *"
+ },
+ {
+  "at": "2026-12-25T06:16:15.976Z",
+  "fighter": "ryusei-ashizawa",
+  "source": "youtube",
+  "status": "unavailable",
+  "message": "HTTP 503: <!DOCTYPE html>\n<html lang=en>\n  <meta charset=utf-8>\n  <meta name=viewport content=\"initial-scale=1, minimum-scale=1, width=device-width\">\n  <title>Error 503 (Server Error)!!1</title>\n  <style>\n    *"
+ },
+ {
+  "at": "2026-12-25T06:16:15.976Z",
+  "fighter": "shinobu-ota",
+  "source": "youtube",
+  "status": "unavailable",
+  "message": "HTTP 503: <!DOCTYPE html>\n<html lang=en>\n  <meta charset=utf-8>\n  <meta name=viewport content=\"initial-scale=1, minimum-scale=1, width=device-width\">\n  <title>Error 503 (Server Error)!!1</title>\n  <style>\n    *"
+ },
+ {
+  "at": "2026-12-25T06:16:15.976Z",
+  "fighter": "shinya-aoki",
+  "source": "youtube",
+  "status": "unavailable",
+  "message": "HTTP 503: <!DOCTYPE html>\n<html lang=en>\n  <meta charset=utf-8>\n  <meta name=viewport content=\"initial-scale=1, minimum-scale=1, width=device-width\">\n  <title>Error 503 (Server Error)!!1</title>\n  <style>\n    *"
+ },
+ {
+  "at": "2026-12-25T06:16:15.976Z",
+  "fighter": "sho-patrick-usami",
+  "source": "youtube",
+  "status": "unavailable",
+  "message": "HTTP 503: <!DOCTYPE html>\n<html lang=en>\n  <meta charset=utf-8>\n  <meta name=viewport content=\"initial-scale=1, minimum-scale=1, width=device-width\">\n  <title>Error 503 (Server Error)!!1</title>\n  <style>\n    *"
+ },
+ {
+  "at": "2026-12-25T06:16:15.976Z",
+  "fighter": "taisei-nishitani",
+  "source": "youtube",
+  "status": "unavailable",
+  "message": "HTTP 503: <!DOCTYPE html>\n<html lang=en>\n  <meta charset=utf-8>\n  <meta name=viewport content=\"initial-scale=1, minimum-scale=1, width=device-width\">\n  <title>Error 503 (Server Error)!!1</title>\n  <style>\n    *"
+ },
+ {
+  "at": "2026-12-25T06:16:15.976Z",
+  "fighter": "takaki-soya",
+  "source": "youtube",
+  "status": "unavailable",
+  "message": "HTTP 503: <!DOCTYPE html>\n<html lang=en>\n  <meta charset=utf-8>\n  <meta name=viewport content=\"initial-scale=1, minimum-scale=1, width=device-width\">\n  <title>Error 503 (Server Error)!!1</title>\n  <style>\n    *"
+ },
+ {
+  "at": "2026-12-25T06:16:15.976Z",
+  "fighter": "tatsuya-kawajiri",
+  "source": "youtube",
+  "status": "unavailable",
+  "message": "HTTP 503: <!DOCTYPE html>\n<html lang=en>\n  <meta charset=utf-8>\n  <meta name=viewport content=\"initial-scale=1, minimum-scale=1, width=device-width\">\n  <title>Error 503 (Server Error)!!1</title>\n  <style>\n    *"
+ },
+ {
+  "at": "2026-12-25T06:16:15.976Z",
+  "fighter": "tenshin-nasukawa",
+  "source": "youtube",
+  "status": "unavailable",
+  "message": "HTTP 503: <!DOCTYPE html>\n<html lang=en>\n  <meta charset=utf-8>\n  <meta name=viewport content=\"initial-scale=1, minimum-scale=1, width=device-width\">\n  <title>Error 503 (Server Error)!!1</title>\n  <style>\n    *"
+ },
+ {
+  "at": "2026-12-25T06:16:15.976Z",
+  "fighter": "toki-tamaru",
+  "source": "youtube",
+  "status": "unavailable",
+  "message": "HTTP 503: <!DOCTYPE html>\n<html lang=en>\n  <meta charset=utf-8>\n  <meta name=viewport content=\"initial-scale=1, minimum-scale=1, width=device-width\">\n  <title>Error 503 (Server Error)!!1</title>\n  <style>\n    *"
+ },
+ {
+  "at": "2026-12-25T06:16:15.976Z",
+  "fighter": "ya-man",
+  "source": "youtube",
+  "status": "unavailable",
+  "message": "HTTP 503: <!DOCTYPE html>\n<html lang=en>\n  <meta charset=utf-8>\n  <meta name=viewport content=\"initial-scale=1, minimum-scale=1, width=device-width\">\n  <title>Error 503 (Server Error)!!1</title>\n  <style>\n    *"
+ },
+ {
+  "at": "2026-12-25T06:16:15.976Z",
+  "fighter": "yoshinori-horie",
+  "source": "youtube",
+  "status": "unavailable",
+  "message": "HTTP 503: <!DOCTYPE html>\n<html lang=en>\n  <meta charset=utf-8>\n  <meta name=viewport content=\"initial-scale=1, minimum-scale=1, width=device-width\">\n  <title>Error 503 (Server Error)!!1</title>\n  <style>\n    *"
+ },
+ {
+  "at": "2026-12-25T06:16:15.976Z",
+  "fighter": "yusuke-yachi",
+  "source": "youtube",
+  "status": "unavailable",
+  "message": "HTTP 503: <!DOCTYPE html>\n<html lang=en>\n  <meta charset=utf-8>\n  <meta name=viewport content=\"initial-scale=1, minimum-scale=1, width=device-width\">\n  <title>Error 503 (Server Error)!!1</title>\n  <style>\n    *"
+ },
+ {
+  "at": "2026-12-25T06:16:15.976Z",
   "fighter": "yutaka-saito",
   "source": "youtube",
   "status": "unavailable",
